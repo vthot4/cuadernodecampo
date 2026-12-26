@@ -15,21 +15,21 @@ Plantas, aves, insectos, moluscos, invertebrados marinos, hongos, algas... todo 
 Cada ficha incluye:
 
 - Nombre científico, autoría y nombres comunes
-- Clasificación taxonómica (reino → especie)
-- Descripción morfológica, ecología y distribución
+- Pistas para reconocer la especie, descripción morfológica, ecología y distribución
+- Clasificación taxonómica, desde el reino hasta la especie
 - Usos y estado de conservación (badge UICN)
 - Notas de campo: fecha, lugar y observaciones propias
-- Galería de fotos con créditos y licencia
+- Fotografía principal y, cuando hay más imágenes, galería de detalles
 
 Además del catálogo, el sitio tiene páginas de **hábitats explorados** (bosque, pradera, humedal, costa y jardín) y una sección de **teoría** con artículos de conocimiento general.
 
 ## Diseño
 
-Estética de cuaderno naturalista: papel crema, tinta oscura y acentos dorados.
+Estética de cuaderno naturalista: papel crema, tinta verde, paisajes ilustrados y acentos dorados.
 
 - Responsive: pensado para móvil, tableta y escritorio
 - Modo oscuro automático (`prefers-color-scheme`)
-- Navegación rápida por categorías en la portada
+- Catálogo por grupos, selección de especies y diario con acceso directo a las notas de campo
 - Respeta `prefers-reduced-motion` y tiene estilos de impresión
 
 ## Tecnología
@@ -88,15 +88,15 @@ Cada categoría tiene su carpeta:
 1. Copiar `_template.html` en la carpeta de la categoría correspondiente
 2. Renombrar el archivo con el nombre científico en minúsculas y separado por guiones (ej: `rosa-canina.html`, `parus-major.html`)
 3. Rellenar los datos de la ficha: taxonomía, morfología, ecología, notas de campo y galería
-4. Guardar las fotos en `categoria/img/nombre-especie/` (`principal.jpg` se usa como miniatura en la portada)
-5. Añadir la especie a su sección en `index.html` (los bloques `type-section` tienen `id` por categoría) y actualizar el contador de la cabecera de sección y las estadísticas globales
-6. Si es una novedad, añadirla a "Últimas Incorporaciones"
+4. Guardar la foto principal en `categoria/img/nombre-especie/principal.jpg` y una versión reducida en `miniatura.webp` (176 px de ancho). Añadir autoría y licencia. Si no hay fotos adicionales, omitir la galería.
+5. Añadir la especie a su sección en `index.html` (los bloques `type-section` tienen `id` por categoría) y actualizar el contador de la sección, el total de la portada y los recuentos de familias y órdenes.
+6. Para destacar una observación en el diario, enlazar a la ficha con `#notas` e indicar la fecha y el lugar.
 
 ## Cómo añadir un hábitat
 
 1. Crear un archivo HTML en `habitats/` con el nombre del hábitat en minúsculas (ej: `jardin.html`)
 2. Seguir la estructura de los hábitats existentes: cabecera, descripción, especies registradas y footer
-3. Añadir la tarjeta del hábitat en la sección "Hábitats Explorados" de `index.html`
+3. Añadir la tarjeta del hábitat en la sección «Explora por hábitat» de `index.html` y actualizar el total de la portada.
 
 ## Cómo añadir un artículo de teoría
 
@@ -107,4 +107,4 @@ Cada categoría tiene su carpeta:
 
 ## Créditos
 
-Las fotos de cada ficha indican autoría y licencia en el pie de la galería.
+Cuando se dispone de los datos de autoría y licencia, figuran al pie de la fotografía o en su galería.

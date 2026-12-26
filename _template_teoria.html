@@ -4,47 +4,55 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>[TITULO] — Codex Naturae</title>
+    <meta name="description" content="[DESCRIPCION]">
     <link rel="stylesheet" href="../../css/style.css">
 </head>
-<body>
+<body class="theory">
 
     <header class="detail-header">
-        <nav class="breadcrumb">
-            <span>&#9753;</span>
-            <a href="../../index.html">CODEX NATURAE</a> &#8250;
-            <a href="../../index.html#teoria">Teoría</a> &#8250;
-            <span>[CATEGORIA]</span> &#8250;
-            <span>[TITULO]</span>
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+            <a class="brand" href="../../index.html">Codex Naturae</a> ›
+            <a href="../../index.html#teoria">Teoría</a> ›
+            <span>[CATEGORIA]</span> ›
+            <span aria-current="page">[TITULO]</span>
         </nav>
         <h1 class="detail-header__scientific-name">[TITULO]</h1>
         <div class="detail-header__common-names">[SUBTITULO]</div>
     </header>
 
-    <section class="detail-section">
-        <h2 class="detail-section__title">Introducción</h2>
-        <div class="field-notes__entry" style="border-left: none; background: transparent; font-style: normal;">
-            [TEXTO_INTRODUCCION]
-        </div>
-    </section>
+    <main>
+        <nav class="quick-nav" id="indice" aria-label="Índice del artículo">
+            <a href="#introduccion">Introducción</a>
+            <a href="#seccion-1">[SECCION_1]</a>
+            <a href="#referencias">Referencias</a>
+        </nav>
 
-    <section class="detail-section">
-        <h2 class="detail-section__title">[SECCION_1]</h2>
-        <div class="field-notes__entry" style="border-left: none; background: transparent; font-style: normal;">
-            [CONTENIDO]
-        </div>
-    </section>
+        <section class="detail-section" id="introduccion">
+            <h2 class="detail-section__title">Introducción</h2>
+            <p>[TEXTO_INTRODUCCION]</p>
+        </section>
 
-    <!-- Añadir más secciones según necesidad -->
+        <section class="detail-section" id="seccion-1">
+            <h2 class="detail-section__title">[SECCION_1]</h2>
+            <p>[CONTENIDO]</p>
+            <aside class="field-notes__entry">
+                <strong>Para tu cuaderno.</strong> [CONSEJO_DE_CAMPO]
+            </aside>
+        </section>
 
-    <section class="detail-section">
-        <h2 class="detail-section__title">Referencias</h2>
-        <div class="field-notes__entry" style="border-left: none; background: transparent; font-style: normal;">
-            [REFERENCIAS]
-        </div>
-    </section>
+        <!-- Añade cada nueva sección también al índice, con su propio id. -->
+
+        <section class="detail-section" id="referencias">
+            <h2 class="detail-section__title">Referencias</h2>
+            <ul>
+                <li>[REFERENCIAS]</li>
+            </ul>
+            <a href="#indice">Volver al índice del artículo</a>
+        </section>
+    </main>
 
     <footer class="site-footer">
-        <a href="../../index.html">&#9753; Volver al catálogo</a>
+        <a href="../../index.html#teoria">Volver a Teoría</a>
     </footer>
 
 </body>

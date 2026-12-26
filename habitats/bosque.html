@@ -3,24 +3,25 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Cómo distinguir robledales y hayedos de la cordillera Cantábrica por la luz, el sotobosque y las plantas que crecen sobre los troncos.">
     <title>Bosque — Codex Naturae</title>
     <link rel="stylesheet" href="../css/style.css">
 </head>
-<body>
+<body class="habitat habitat--bosque">
 
     <header class="detail-header">
-        <nav class="breadcrumb">
-            <span>&#9753;</span>
-            <a href="../index.html">CODEX NATURAE</a> &#8250;
-            <span>Hábitats</span> &#8250;
+        <nav class="breadcrumb" aria-label="Ruta de navegación">
+            <a class="brand" href="../index.html">Codex Naturae</a> ›
+            <a href="../index.html#habitats">Hábitats</a> ›
             <span>Bosque</span>
         </nav>
-        <h1 class="detail-header__scientific-name">&#127794; Bosque</h1>
+        <h1 class="detail-header__scientific-name">Bosque</h1>
         <div class="detail-header__common-names">Bosque caducifolio atlántico — Cordillera Cantábrica</div>
     </header>
 
+    <main>
     <section class="detail-section">
-        <h2 class="detail-section__title">Descripción del Hábitat</h2>
+        <h2 class="detail-section__title">Claves del paisaje</h2>
         <div class="detail-grid">
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Tipo:</span>
@@ -36,7 +37,7 @@
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Clima:</span>
-                <span>Oceánico (Cfb Köppen), temperatura media 10–13 °C</span>
+                <span>Oceánico (Cfb de Köppen), temperatura media 10–13 °C</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Precipitación:</span>
@@ -52,21 +53,19 @@
             </div>
         </div>
 
-        <p style="margin-top: 20px; line-height: 1.7; color: var(--text-secondary);">
-            Formaciones forestales dominadas por <em>Quercus robur</em> (roble pedunculado) y <em>Fagus sylvatica</em> (haya) que constituyen el paisaje vegetal más representativo de la vertiente atlántica cantábrica. En las cotas más bajas predomina el robledal, con un sotobosque rico en <em>Corylus avellana</em>, <em>Crataegus monogyna</em> e <em>Ilex aquifolium</em>. A partir de los 600–800 m, el hayedo toma el relevo, formando masas densas y umbrías con escaso sotobosque.
-        </p>
+        <p>En las cotas bajas de la vertiente atlántica predominan los robledales de roble pedunculado (<em>Quercus robur</em>). Bajo sus copas crecen avellanos, espinos albares y acebos. Hacia los 600–800 m suelen ganar terreno las hayas (<em>Fagus sylvatica</em>). Sus copas densas dejan pasar poca luz en verano y el sotobosque se vuelve más escaso.</p>
 
-        <p style="margin-top: 14px; line-height: 1.7; color: var(--text-secondary);">
-            La elevada humedad atlántica favorece una comunidad epifítica extraordinariamente diversa: musgos, líquenes y helechos (especialmente <em>Polypodium vulgare</em>) tapizan troncos y ramas. La estacionalidad marca el ritmo del bosque — la brotación primaveral, la exuberancia estival, la explosión cromática otoñal y el esqueleto invernal desnudo ofrecen paisajes radicalmente distintos.
-        </p>
+        <p>Antes de que broten las hojas en primavera, la luz alcanza el suelo del bosque. En otoño, la caída de la hoja vuelve a abrir claros entre las ramas. La humedad favorece a los musgos, líquenes y helechos como el polipodio (<em>Polypodium vulgare</em>), que pueden crecer sobre la corteza.</p>
 
-        <p style="margin-top: 14px; line-height: 1.7; color: var(--text-secondary);">
-            La fauna asociada incluye <em>Capreolus capreolus</em> (corzo), <em>Sus scrofa</em> (jabalí), <em>Dendrocopos major</em> (pico picapinos) y <em>Salamandra salamandra</em>. La principal amenaza actual es la sustitución de masas autóctonas por plantaciones de <em>Eucalyptus globulus</em>, que alteran profundamente la estructura y biodiversidad del ecosistema.
-        </p>
+        <p>El corzo, el jabalí, el pico picapinos y la salamandra común encuentran refugio en estos bosques. La sustitución de robledales y hayedos por plantaciones de eucalipto (<em>Eucalyptus globulus</em>) modifica la estructura del bosque y reduce la variedad de refugios.</p>
+
+        <aside class="field-notes__entry">
+            <p><strong>Pista de observación.</strong> Desde el sendero, busca en la madera caída hongos en forma de abanico. Si ves bandas de distintos colores, dibuja su disposición y anota si los abanicos se solapan. Deja el tronco en su sitio y no desprendas los hongos.</p>
+        </aside>
     </section>
 
     <section class="detail-section">
-        <h2 class="detail-section__title">Flora y Fauna Típica</h2>
+        <h2 class="detail-section__title">Especies características</h2>
         <div class="detail-grid">
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Árboles:</span>
@@ -88,11 +87,11 @@
     </section>
 
     <section class="detail-section">
-        <h2 class="detail-section__title">Especies Registradas</h2>
+        <h2 class="detail-section__title">Fichas relacionadas</h2>
         <div class="species-list">
             <div class="species-list__item">
                 <a href="../otros/trametes-versicolor.html">
-                    <img class="species-list__thumb" src="../otros/img/trametes-versicolor/principal.jpg" alt="">
+                    <img class="species-list__thumb" loading="lazy" src="../otros/img/trametes-versicolor/miniatura.webp" alt="">
                     <span class="species-list__info">
                         <span class="species-list__name">Trametes versicolor</span>
                         <span class="species-list__common">Cola de pavo</span>
@@ -103,8 +102,10 @@
         </div>
     </section>
 
+    </main>
+
     <footer class="site-footer">
-        <a href="../index.html">&#9753; Volver al catálogo</a>
+        <a href="../index.html#habitats">Volver a hábitats</a>
     </footer>
 
 </body>

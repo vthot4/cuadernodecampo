@@ -3,163 +3,140 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Codex Naturae — Catálogo de Especies</title>
-    <meta name="description" content="Codex Naturae: cuaderno de campo con fichas de plantas, aves, insectos, moluscos, invertebrados marinos y más especies observadas en la naturaleza.">
-    <meta name="theme-color" content="#fdfaf3">
+    <title>Codex Naturae — Cuaderno de campo</title>
+    <meta name="description" content="Un cuaderno de campo de Castro Urdiales y otros rincones de España. Explora especies por grupo o hábitat, con fotos, pistas de identificación y notas de campo.">
+    <meta name="theme-color" content="#faf9f3" media="(prefers-color-scheme: light)">
+    <meta name="theme-color" content="#14211e" media="(prefers-color-scheme: dark)">
     <meta property="og:type" content="website">
     <meta property="og:title" content="Codex Naturae — Cuaderno de campo">
     <meta property="og:description" content="Catálogo personal de especies: observar, identificar y anotar.">
     <meta property="og:url" content="https://vthot4.github.io/cuadernodecampo/">
-    <meta property="og:image" content="https://vthot4.github.io/cuadernodecampo/aves/img/gyps-fulvus/principal.jpg">
-    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E">
+    <meta property="og:image" content="https://vthot4.github.io/cuadernodecampo/img/paisaje.webp">
+    <link rel="icon" href="img/ramita.svg">
     <link rel="stylesheet" href="css/style.css">
 </head>
-<body>
-
-    <!-- Header -->
-    <header class="site-header">
-        <div class="site-header__subtitle">Cuaderno de Campo</div>
-        <h1 class="site-header__title">CODEX NATURAE</h1>
-        <hr class="site-header__rule">
-        <div class="site-header__tagline">Catálogo personal de especies</div>
+<body class="home" id="inicio">
+    <a class="skip" href="#catalogo">Saltar al catálogo</a>
+    <header class="masthead">
+        <a class="brand" href="#inicio">Codex Naturae</a>
+        <nav aria-label="Principal">
+            <a href="#inicio" aria-current="page">Inicio</a>
+            <a href="#catalogo">Catálogo</a>
+            <a href="#habitats">Hábitats</a>
+            <a href="#teoria">Teoría</a>
+            <a href="#diario" class="journal-link">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5v15q5-2 10 1 5-3 10-1V5q-5-2-10 1v15"/></svg>
+                Diario
+            </a>
+        </nav>
     </header>
+    <main>
+    <section class="cover">
+        <div class="wrap">
+            <p class="eyebrow">
+                <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20 10c0 5-8 12-8 12S4 15 4 10a8 8 0 1 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                Castro Urdiales, Cantabria
+            </p>
+            <h1>Cuaderno de campo</h1>
+            <p class="intro">Fotografías y apuntes sobre las especies que encuentro entre la costa cantábrica, el bosque y el jardín.</p>
+            <div class="cover-actions">
+                <a class="button" href="#catalogo">Explorar catálogo
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M12 3v17m-7-7 7 7 7-7"/></svg>
+                </a>
+                <span>34 especies <b>·</b> <a href="#habitats">5 hábitats</a></span>
+            </div>
+        </div>
+    </section>
 
-    <!-- Global Stats -->
-    <div class="global-stats">
-        <div class="global-stats__item">
-            <span class="global-stats__number">34</span>
-            <span class="global-stats__label">Especies</span>
+    <section class="wrap highlights">
+        <div class="section-head">
+            <h2>Especies destacadas</h2>
+            <a class="more" href="#catalogo">Ver todas <span aria-hidden="true">→</span></a>
         </div>
-        <div class="global-stats__item">
-            <span class="global-stats__number">5</span>
-            <span class="global-stats__label">Hábitats</span>
-        </div>
-        <div class="global-stats__item">
-            <span class="global-stats__number">25</span>
-            <span class="global-stats__label">Familias</span>
-        </div>
-        <div class="global-stats__item">
-            <span class="global-stats__number">23</span>
-            <span class="global-stats__label">Órdenes</span>
-        </div>
-    </div>
-
-    <!-- Navegación por categorías -->
-    <nav class="quick-nav" aria-label="Categorías">
-        <a href="#plantas">&#127793; Plantas</a>
-        <a href="#aves">&#128038; Aves</a>
-        <a href="#insectos">&#129419; Insectos</a>
-        <a href="#peces">&#128031; Peces</a>
-        <a href="#moluscos">&#129424; Moluscos</a>
-        <a href="#invertebrados-marinos">&#129704; Invertebrados marinos</a>
-        <a href="#otros">&#128269; Otros</a>
-        <a href="#teoria">&#128214; Teoría</a>
-    </nav>
-
-    <!-- Últimas Incorporaciones -->
-    <section class="latest-additions">
-        <div class="section-label">&#9753; Últimas Incorporaciones &#9753;</div>
-        <div class="latest-additions__grid">
-            <a href="invertebrados-marinos/chthamalus-montagui.html" class="latest-card">
-                <div class="latest-card__img">
-                    <img src="invertebrados-marinos/img/chthamalus-montagui/principal.jpg" alt="Chthamalus montagui">
-                </div>
-                <div class="latest-card__body">
-                    <div class="latest-card__name">Chthamalus montagui</div>
-                    <div class="latest-card__common">Cantamalus</div>
-                    <div class="latest-card__family">Chthamalidae</div>
-                </div>
+        <div class="highlights-grid">
+            <a class="feature" href="aves/passer-domesticus.html">
+                <img src="aves/img/passer-domesticus/principal.jpg" alt="">
+                <span class="tag">
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M2 19c4-3 6-7 9-12a5 5 0 0 1 9 0l2 2-3 1c-1 7-5 10-12 9L2 21zM7 17l6-5M16 7h.2"/></svg>
+                    Aves
+                </span>
+                <strong>Gorrión común</strong>
+                <i>Passer domesticus</i>
             </a>
-            <a href="otros/ulva-lactuca.html" class="latest-card">
-                <div class="latest-card__img">
-                    <img src="otros/img/ulva-lactuca/principal.jpg" alt="Ulva lactuca">
-                </div>
-                <div class="latest-card__body">
-                    <div class="latest-card__name">Ulva lactuca</div>
-                    <div class="latest-card__common">Lechuga de mar</div>
-                    <div class="latest-card__family">Ulvaceae</div>
-                </div>
+            <a class="feature" href="plantas/rosa-canina.html">
+                <img src="plantas/img/rosa-canina/principal.jpg" alt="">
+                <span class="tag">
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M5 18C0 7 14 6 20 3c1 10-1 19-13 16M3 22 15 10"/></svg>
+                    Plantas
+                </span>
+                <strong>Rosa silvestre</strong>
+                <i>Rosa canina</i>
             </a>
-            <a href="aves/gyps-fulvus.html" class="latest-card">
-                <div class="latest-card__img">
-                    <img src="aves/img/gyps-fulvus/principal.jpg" alt="Gyps fulvus">
-                </div>
-                <div class="latest-card__body">
-                    <div class="latest-card__name">Gyps fulvus</div>
-                    <div class="latest-card__common">Buitre leonado</div>
-                    <div class="latest-card__family">Accipitridae</div>
-                </div>
+            <a class="feature" href="moluscos/sepia-officinalis.html">
+                <img src="moluscos/img/sepia-officinalis/principal.jpg" alt="">
+                <span class="tag">
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M8 20a9 9 0 1 1 10-1l-4 2h-4zm0 0L5 10m5 10L9 5m5 15 1-15m1 15 4-10"/></svg>
+                    Moluscos
+                </span>
+                <strong>Sepia común</strong>
+                <i>Sepia officinalis</i>
             </a>
-            <a href="otros/trametes-versicolor.html" class="latest-card">
-                <div class="latest-card__img">
-                    <img src="otros/img/trametes-versicolor/principal.jpg" alt="Trametes versicolor">
-                </div>
-                <div class="latest-card__body">
-                    <div class="latest-card__name">Trametes versicolor</div>
-                    <div class="latest-card__common">Cola de pavo</div>
-                    <div class="latest-card__family">Polyporaceae</div>
-                </div>
+            <a class="feature" href="insectos/graphosoma-italicum.html">
+                <img src="insectos/img/graphosoma-italicum/principal.jpg" alt="">
+                <span class="tag">
+                    <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M6 13a6 7 0 0 0 12 0 6 7 0 0 0-12 0Zm6-6v13M8 3l2 3m6-3-2 3M6 10 3 8m14 2 4-2M6 14H2m16 0h4M7 18l-3 3m13-3 3 3"/></svg>
+                    Insectos
+                </span>
+                <strong>Chinche rayada</strong>
+                <i>Graphosoma italicum</i>
             </a>
         </div>
     </section>
 
-    <!-- Hábitats Explorados -->
-    <section class="habitats">
-        <div class="section-label">&#9753; Hábitats Explorados &#9753;</div>
-        <div class="habitats__grid">
-            <a href="habitats/bosque.html" class="habitat-card habitat-card--bosque">
-                <div class="habitat-card__icon">&#127794;</div>
-                <div class="habitat-card__name">Bosque</div>
-                <div class="habitat-card__desc">Caducifolio y mixto</div>
-            </a>
-            <a href="habitats/pradera.html" class="habitat-card habitat-card--pradera">
-                <div class="habitat-card__icon">&#127966;</div>
-                <div class="habitat-card__name">Pradera</div>
-                <div class="habitat-card__desc">Prados de montaña</div>
-            </a>
-            <a href="habitats/humedal.html" class="habitat-card habitat-card--humedal">
-                <div class="habitat-card__icon">&#128167;</div>
-                <div class="habitat-card__name">Humedal</div>
-                <div class="habitat-card__desc">Ríos y lagunas</div>
-            </a>
-            <a href="habitats/costa.html" class="habitat-card habitat-card--costa">
-                <div class="habitat-card__icon">&#127754;</div>
-                <div class="habitat-card__name">Costa</div>
-                <div class="habitat-card__desc">Litoral atlántico</div>
-            </a>
-            <a href="habitats/jardin.html" class="habitat-card habitat-card--jardin">
-                <div class="habitat-card__icon">&#127807;</div>
-                <div class="habitat-card__name">Jardín</div>
-                <div class="habitat-card__desc">Costero atlántico</div>
-            </a>
+    <section class="wrap" id="habitats">
+        <h2>Explora por hábitat</h2>
+        <div class="habitats-grid">
+            <a href="habitats/bosque.html"><img loading="lazy" src="img/bosque.webp" alt="">Bosque</a>
+            <a href="habitats/pradera.html"><img loading="lazy" src="img/pradera.webp" alt="">Pradera</a>
+            <a href="habitats/humedal.html"><img loading="lazy" src="img/humedal.webp" alt="">Humedal</a>
+            <a href="habitats/costa.html"><img loading="lazy" src="img/costa.webp" alt="">Costa</a>
+            <a href="habitats/jardin.html"><img loading="lazy" src="img/jardin.webp" alt="">Jardín</a>
         </div>
     </section>
 
-    <!-- Catálogo de Especies -->
-    <section class="catalog">
-        <div class="section-label">&#9753; Catálogo de Especies &#9753;</div>
+    <section class="wrap" id="catalogo">
+        <h2>Catálogo de especies</h2>
+        <p>34 familias y 32 órdenes. Elige un grupo para comparar lo que has visto con las fotos y los rasgos de cada especie.</p>
+        <nav class="quick-nav" aria-label="Grupos de especies">
+            <a href="#plantas">Plantas</a>
+            <a href="#aves">Aves</a>
+            <a href="#insectos">Insectos</a>
+            <a href="#peces">Peces</a>
+            <a href="#moluscos">Moluscos</a>
+            <a href="#invertebrados-marinos">Invertebrados marinos</a>
+            <a href="#otros">Otros grupos</a>
+        </nav>
 
         <!-- Plantas -->
         <div class="type-section" id="plantas">
             <div class="type-section__header">
-                <span class="type-section__icon">&#127793;</span>
-                <span class="type-section__name">Plantas</span>
+                <h3>Plantas</h3>
                 <span class="type-section__count">6 especies</span>
             </div>
             <div class="species-list">
                 <div class="species-list__item">
                     <a href="plantas/rosa-canina.html">
-                        <img class="species-list__thumb" src="plantas/img/rosa-canina/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="plantas/img/rosa-canina/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Rosa canina</span>
-                            <span class="species-list__common">Escaramujo</span>
+                            <span class="species-list__common">Rosa silvestre</span>
                         </span>
                         <span class="species-list__family">Rosaceae</span>
                     </a>
                 </div>
                 <div class="species-list__item">
                     <a href="plantas/leptospermum-scoparium.html">
-                        <img class="species-list__thumb" src="plantas/img/leptospermum-scoparium/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="plantas/img/leptospermum-scoparium/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Leptospermum scoparium</span>
                             <span class="species-list__common">Manuka</span>
@@ -169,7 +146,7 @@
                 </div>
                 <div class="species-list__item">
                     <a href="plantas/cupressus-sempervirens.html">
-                        <img class="species-list__thumb" src="plantas/img/cupressus-sempervirens/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="plantas/img/cupressus-sempervirens/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Cupressus sempervirens</span>
                             <span class="species-list__common">Ciprés</span>
@@ -179,7 +156,7 @@
                 </div>
                 <div class="species-list__item">
                     <a href="plantas/salvia-rosmarinus.html">
-                        <img class="species-list__thumb" src="plantas/img/salvia-rosmarinus/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="plantas/img/salvia-rosmarinus/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Salvia rosmarinus</span>
                             <span class="species-list__common">Romero</span>
@@ -189,7 +166,7 @@
                 </div>
                 <div class="species-list__item">
                     <a href="plantas/petroselinum-crispum.html">
-                        <img class="species-list__thumb" src="plantas/img/petroselinum-crispum/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="plantas/img/petroselinum-crispum/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Petroselinum crispum</span>
                             <span class="species-list__common">Perejil</span>
@@ -199,7 +176,7 @@
                 </div>
                 <div class="species-list__item">
                     <a href="plantas/citrus-limon.html">
-                        <img class="species-list__thumb" src="plantas/img/citrus-limon/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="plantas/img/citrus-limon/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Citrus × limon</span>
                             <span class="species-list__common">Limonero</span>
@@ -213,14 +190,13 @@
         <!-- Aves -->
         <div class="type-section" id="aves">
             <div class="type-section__header">
-                <span class="type-section__icon">&#128038;</span>
-                <span class="type-section__name">Aves</span>
+                <h3>Aves</h3>
                 <span class="type-section__count">3 especies</span>
             </div>
             <div class="species-list">
                 <div class="species-list__item">
                     <a href="aves/gyps-fulvus.html">
-                        <img class="species-list__thumb" src="aves/img/gyps-fulvus/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="aves/img/gyps-fulvus/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Gyps fulvus</span>
                             <span class="species-list__common">Buitre leonado</span>
@@ -230,7 +206,7 @@
                 </div>
                 <div class="species-list__item">
                     <a href="aves/larus-michahellis.html">
-                        <img class="species-list__thumb" src="aves/img/larus-michahellis/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="aves/img/larus-michahellis/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Larus michahellis</span>
                             <span class="species-list__common">Gaviota patiamarilla</span>
@@ -240,7 +216,7 @@
                 </div>
                 <div class="species-list__item">
                     <a href="aves/passer-domesticus.html">
-                        <img class="species-list__thumb" src="aves/img/passer-domesticus/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="aves/img/passer-domesticus/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Passer domesticus</span>
                             <span class="species-list__common">Gorrión común</span>
@@ -254,24 +230,23 @@
         <!-- Insectos -->
         <div class="type-section" id="insectos">
             <div class="type-section__header">
-                <span class="type-section__icon">&#129419;</span>
-                <span class="type-section__name">Insectos</span>
+                <h3>Insectos</h3>
                 <span class="type-section__count">5 especies</span>
             </div>
             <div class="species-list">
                 <div class="species-list__item">
                     <a href="insectos/apis-mellifera.html">
-                        <img class="species-list__thumb" src="insectos/img/apis-mellifera/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="insectos/img/apis-mellifera/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Apis mellifera</span>
-                            <span class="species-list__common">Abeja común</span>
+                            <span class="species-list__common">Abeja melífera</span>
                         </span>
                         <span class="species-list__family">Apidae</span>
                     </a>
                 </div>
                 <div class="species-list__item">
                     <a href="insectos/clonopsis-gallica.html">
-                        <img class="species-list__thumb" src="insectos/img/clonopsis-gallica/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="insectos/img/clonopsis-gallica/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Clonopsis gallica</span>
                             <span class="species-list__common">Insecto palo</span>
@@ -281,17 +256,17 @@
                 </div>
                 <div class="species-list__item">
                     <a href="insectos/coccinella-septempunctata.html">
-                        <img class="species-list__thumb" src="insectos/img/coccinella-septempunctata/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="insectos/img/coccinella-septempunctata/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Coccinella septempunctata</span>
-                            <span class="species-list__common">Mariquita</span>
+                            <span class="species-list__common">Mariquita de siete puntos</span>
                         </span>
                         <span class="species-list__family">Coccinellidae</span>
                     </a>
                 </div>
                 <div class="species-list__item">
                     <a href="insectos/graphosoma-italicum.html">
-                        <img class="species-list__thumb" src="insectos/img/graphosoma-italicum/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="insectos/img/graphosoma-italicum/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Graphosoma italicum</span>
                             <span class="species-list__common">Chinche rayada</span>
@@ -301,7 +276,7 @@
                 </div>
                 <div class="species-list__item">
                     <a href="insectos/lasius-niger.html">
-                        <img class="species-list__thumb" src="insectos/img/lasius-niger/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="insectos/img/lasius-niger/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Lasius niger</span>
                             <span class="species-list__common">Hormiga negra de jardín</span>
@@ -312,35 +287,16 @@
             </div>
         </div>
 
-        <!-- Mamíferos -->
-        <div class="type-section" id="mamiferos">
-            <div class="type-section__header">
-                <span class="type-section__icon">&#128054;</span>
-                <span class="type-section__name">Mamíferos</span>
-                <span class="type-section__count">0 especies</span>
-            </div>
-        </div>
-
-        <!-- Reptiles -->
-        <div class="type-section" id="reptiles">
-            <div class="type-section__header">
-                <span class="type-section__icon">&#128013;</span>
-                <span class="type-section__name">Reptiles</span>
-                <span class="type-section__count">0 especies</span>
-            </div>
-        </div>
-
         <!-- Peces -->
         <div class="type-section" id="peces">
             <div class="type-section__header">
-                <span class="type-section__icon">&#128031;</span>
-                <span class="type-section__name">Peces</span>
+                <h3>Peces</h3>
                 <span class="type-section__count">3 especies</span>
             </div>
             <div class="species-list">
                 <div class="species-list__item">
                     <a href="peces/dicentrarchus-labrax.html">
-                        <img class="species-list__thumb" src="peces/img/dicentrarchus-labrax/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="peces/img/dicentrarchus-labrax/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Dicentrarchus labrax</span>
                             <span class="species-list__common">Lubina</span>
@@ -350,7 +306,7 @@
                 </div>
                 <div class="species-list__item">
                     <a href="peces/diplodus-vulgaris.html">
-                        <img class="species-list__thumb" src="peces/img/diplodus-vulgaris/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="peces/img/diplodus-vulgaris/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Diplodus vulgaris</span>
                             <span class="species-list__common">Mojarra</span>
@@ -360,7 +316,7 @@
                 </div>
                 <div class="species-list__item">
                     <a href="peces/labrus-bergylta.html">
-                        <img class="species-list__thumb" src="peces/img/labrus-bergylta/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="peces/img/labrus-bergylta/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Labrus bergylta</span>
                             <span class="species-list__common">Durdo</span>
@@ -374,14 +330,13 @@
         <!-- Moluscos -->
         <div class="type-section" id="moluscos">
             <div class="type-section__header">
-                <span class="type-section__icon">&#129424;</span>
-                <span class="type-section__name">Moluscos</span>
+                <h3>Moluscos</h3>
                 <span class="type-section__count">4 especies</span>
             </div>
             <div class="species-list">
                 <div class="species-list__item">
                     <a href="moluscos/cornu-aspersum.html">
-                        <img class="species-list__thumb" src="moluscos/img/cornu-aspersum/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="moluscos/img/cornu-aspersum/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Cornu aspersum</span>
                             <span class="species-list__common">Caracol común</span>
@@ -391,7 +346,7 @@
                 </div>
                 <div class="species-list__item">
                     <a href="moluscos/arion-vulgaris.html">
-                        <img class="species-list__thumb" src="moluscos/img/arion-vulgaris/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="moluscos/img/arion-vulgaris/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Arion vulgaris</span>
                             <span class="species-list__common">Babosa común</span>
@@ -401,7 +356,7 @@
                 </div>
                 <div class="species-list__item">
                     <a href="moluscos/patella-vulgata.html">
-                        <img class="species-list__thumb" src="moluscos/img/patella-vulgata/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="moluscos/img/patella-vulgata/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Patella vulgata</span>
                             <span class="species-list__common">Lapa</span>
@@ -411,10 +366,10 @@
                 </div>
                 <div class="species-list__item">
                     <a href="moluscos/sepia-officinalis.html">
-                        <img class="species-list__thumb" src="moluscos/img/sepia-officinalis/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="moluscos/img/sepia-officinalis/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Sepia officinalis</span>
-                            <span class="species-list__common">Sepia</span>
+                            <span class="species-list__common">Sepia común</span>
                         </span>
                         <span class="species-list__family">Sepiidae</span>
                     </a>
@@ -425,14 +380,13 @@
         <!-- Invertebrados Marinos -->
         <div class="type-section" id="invertebrados-marinos">
             <div class="type-section__header">
-                <span class="type-section__icon">&#129704;</span>
-                <span class="type-section__name">Invertebrados Marinos</span>
+                <h3>Invertebrados marinos</h3>
                 <span class="type-section__count">8 especies</span>
             </div>
             <div class="species-list">
                 <div class="species-list__item">
                     <a href="invertebrados-marinos/actinia-equina.html">
-                        <img class="species-list__thumb" src="invertebrados-marinos/img/actinia-equina/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="invertebrados-marinos/img/actinia-equina/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Actinia equina</span>
                             <span class="species-list__common">Anémona de mar</span>
@@ -442,7 +396,7 @@
                 </div>
                 <div class="species-list__item">
                     <a href="invertebrados-marinos/aplysia-depilans.html">
-                        <img class="species-list__thumb" src="invertebrados-marinos/img/aplysia-depilans/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="invertebrados-marinos/img/aplysia-depilans/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Aplysia depilans</span>
                             <span class="species-list__common">Liebre de mar</span>
@@ -452,17 +406,17 @@
                 </div>
                 <div class="species-list__item">
                     <a href="invertebrados-marinos/chthamalus-montagui.html">
-                        <img class="species-list__thumb" src="invertebrados-marinos/img/chthamalus-montagui/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="invertebrados-marinos/img/chthamalus-montagui/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Chthamalus montagui</span>
-                            <span class="species-list__common">Cantamalus</span>
+                            <span class="species-list__common">Balano de Montagu</span>
                         </span>
                         <span class="species-list__family">Chthamalidae</span>
                     </a>
                 </div>
                 <div class="species-list__item">
                     <a href="invertebrados-marinos/asterias-rubens.html">
-                        <img class="species-list__thumb" src="invertebrados-marinos/img/asterias-rubens/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="invertebrados-marinos/img/asterias-rubens/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Asterias rubens</span>
                             <span class="species-list__common">Estrella de mar</span>
@@ -472,7 +426,7 @@
                 </div>
                 <div class="species-list__item">
                     <a href="invertebrados-marinos/holothuria-tubulosa.html">
-                        <img class="species-list__thumb" src="invertebrados-marinos/img/holothuria-tubulosa/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="invertebrados-marinos/img/holothuria-tubulosa/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Holothuria tubulosa</span>
                             <span class="species-list__common">Pepino de mar</span>
@@ -482,17 +436,17 @@
                 </div>
                 <div class="species-list__item">
                     <a href="invertebrados-marinos/maja-brachydactyla.html">
-                        <img class="species-list__thumb" src="invertebrados-marinos/img/maja-brachydactyla/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="invertebrados-marinos/img/maja-brachydactyla/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Maja brachydactyla</span>
-                            <span class="species-list__common">Araña de mar</span>
+                            <span class="species-list__common">Centollo</span>
                         </span>
                         <span class="species-list__family">Majidae</span>
                     </a>
                 </div>
                 <div class="species-list__item">
                     <a href="invertebrados-marinos/ophioderma-longicauda.html">
-                        <img class="species-list__thumb" src="invertebrados-marinos/img/ophioderma-longicauda/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="invertebrados-marinos/img/ophioderma-longicauda/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Ophioderma longicauda</span>
                             <span class="species-list__common">Ofiura lisa</span>
@@ -502,7 +456,7 @@
                 </div>
                 <div class="species-list__item">
                     <a href="invertebrados-marinos/paracentrotus-lividus.html">
-                        <img class="species-list__thumb" src="invertebrados-marinos/img/paracentrotus-lividus/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="invertebrados-marinos/img/paracentrotus-lividus/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Paracentrotus lividus</span>
                             <span class="species-list__common">Erizo de mar</span>
@@ -513,44 +467,16 @@
             </div>
         </div>
 
-        <!-- Bacterias -->
-        <div class="type-section" id="bacterias">
-            <div class="type-section__header">
-                <span class="type-section__icon">&#129440;</span>
-                <span class="type-section__name">Bacterias</span>
-                <span class="type-section__count">0 especies</span>
-            </div>
-        </div>
-
-        <!-- Protozoos -->
-        <div class="type-section" id="protozoos">
-            <div class="type-section__header">
-                <span class="type-section__icon">&#128300;</span>
-                <span class="type-section__name">Protozoos</span>
-                <span class="type-section__count">0 especies</span>
-            </div>
-        </div>
-
-        <!-- Microalgas -->
-        <div class="type-section" id="microalgas">
-            <div class="type-section__header">
-                <span class="type-section__icon">&#129516;</span>
-                <span class="type-section__name">Microalgas</span>
-                <span class="type-section__count">0 especies</span>
-            </div>
-        </div>
-
         <!-- Otros -->
         <div class="type-section" id="otros">
             <div class="type-section__header">
-                <span class="type-section__icon">&#128269;</span>
-                <span class="type-section__name">Otros</span>
+                <h3>Otros grupos</h3>
                 <span class="type-section__count">5 especies</span>
             </div>
             <div class="species-list">
                 <div class="species-list__item">
                     <a href="otros/brachionus-plicatilis.html">
-                        <img class="species-list__thumb" src="otros/img/brachionus-plicatilis/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="otros/img/brachionus-plicatilis/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Brachionus plicatilis</span>
                             <span class="species-list__common">Rotífero marino</span>
@@ -560,7 +486,7 @@
                 </div>
                 <div class="species-list__item">
                     <a href="otros/codium-tomentosum.html">
-                        <img class="species-list__thumb" src="otros/img/codium-tomentosum/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="otros/img/codium-tomentosum/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Codium tomentosum</span>
                             <span class="species-list__common">Alga codium</span>
@@ -570,7 +496,7 @@
                 </div>
                 <div class="species-list__item">
                     <a href="otros/milnesium-tardigradum.html">
-                        <img class="species-list__thumb" src="otros/img/milnesium-tardigradum/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="otros/img/milnesium-tardigradum/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Milnesium tardigradum</span>
                             <span class="species-list__common">Oso de agua</span>
@@ -580,7 +506,7 @@
                 </div>
                 <div class="species-list__item">
                     <a href="otros/trametes-versicolor.html">
-                        <img class="species-list__thumb" src="otros/img/trametes-versicolor/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="otros/img/trametes-versicolor/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Trametes versicolor</span>
                             <span class="species-list__common">Cola de pavo</span>
@@ -590,7 +516,7 @@
                 </div>
                 <div class="species-list__item">
                     <a href="otros/ulva-lactuca.html">
-                        <img class="species-list__thumb" src="otros/img/ulva-lactuca/principal.jpg" alt="">
+                        <img class="species-list__thumb" loading="lazy" src="otros/img/ulva-lactuca/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Ulva lactuca</span>
                             <span class="species-list__common">Lechuga de mar</span>
@@ -602,64 +528,40 @@
         </div>
     </section>
 
-    <!-- Teoría -->
-    <section id="teoria" class="catalog">
-        <div class="section-label">&#9753; Teoría &#9753;</div>
-
-        <!-- Botánica -->
-        <div class="type-section">
-            <div class="type-section__header">
-                <span class="type-section__icon">&#127793;</span>
-                <span class="type-section__name">Botánica</span>
-                <span class="type-section__count">1 artículo</span>
+    <section class="wrap" id="teoria">
+        <h2>Teoría de campo</h2>
+        <a class="lesson" href="teoria/botanica/partes-de-una-planta.html">
+            <img loading="lazy" src="plantas/img/rosa-canina/fruto.jpg" alt="Escaramujos del rosal silvestre">
+            <div>
+                <span class="eyebrow">Botánica</span>
+                <h3>Partes de una planta</h3>
+                <p>¿Dónde termina una hoja y empieza la siguiente? Sigue las ramas de un rosal para distinguir tallos, hojas, flores y frutos.</p>
+                <span class="more">Leer la guía <span aria-hidden="true">→</span></span>
             </div>
-            <div class="species-list">
-                <div class="species-list__item">
-                    <a href="teoria/botanica/partes-de-una-planta.html">
-                        <span class="species-list__info">
-                            <span class="species-list__name">Partes de una planta</span>
-                            <span class="species-list__common">Morfología vegetal básica</span>
-                        </span>
-                    </a>
-                </div>
-            </div>
-        </div>
-
-        <!-- Zoología -->
-        <div class="type-section">
-            <div class="type-section__header">
-                <span class="type-section__icon">&#128054;</span>
-                <span class="type-section__name">Zoología</span>
-                <span class="type-section__count">0 artículos</span>
-            </div>
-        </div>
-
-        <!-- Ecología -->
-        <div class="type-section">
-            <div class="type-section__header">
-                <span class="type-section__icon">&#127807;</span>
-                <span class="type-section__name">Ecología</span>
-                <span class="type-section__count">0 artículos</span>
-            </div>
-        </div>
-
-        <!-- Microbiología -->
-        <div class="type-section">
-            <div class="type-section__header">
-                <span class="type-section__icon">&#128300;</span>
-                <span class="type-section__name">Microbiología</span>
-                <span class="type-section__count">0 artículos</span>
-            </div>
+        </a>
+    </section>
+    <section class="wrap" id="diario">
+        <h2>Diario de campo</h2>
+        <p>Últimas incorporaciones · Castro Urdiales, <time datetime="2026-05-31">31 de mayo de 2026</time></p>
+        <div class="journal">
+            <a href="invertebrados-marinos/chthamalus-montagui.html#notas">
+                <strong>Balano de Montagu</strong>Una franja de pequeños crustáceos cubre la roca en la playa de Ostende.
+            </a>
+            <a href="otros/ulva-lactuca.html#notas">
+                <strong>Lechuga de mar</strong>Entre las láminas verdes y translúcidas se refugian mojarras jóvenes.
+            </a>
+            <a href="aves/gyps-fulvus.html#notas">
+                <strong>Buitre leonado</strong>Sobre los acantilados del monte Cerredo, los buitres ganan altura en círculos.
+            </a>
+            <a href="otros/trametes-versicolor.html#notas">
+                <strong>Cola de pavo</strong>Abanicos de bandas azules, pardas y crema se solapan sobre un tocón de roble.
+            </a>
         </div>
     </section>
-
-    <!-- Footer -->
+    </main>
     <footer class="site-footer">
-        <div>Cuaderno de campo · Última actualización: Mayo 2026</div>
-        <div class="site-footer__links">
-            <a href="https://vthot4.github.io/cuadernodecampo/">vthot4.github.io/cuadernodecampo</a> ·
-            <a href="https://github.com/vthot4/cuadernodecampo">Código en GitHub</a>
-        </div>
+        <a href="#inicio">Volver arriba ↑</a>
+        <a href="https://github.com/vthot4/cuadernodecampo">Código en GitHub</a>
     </footer>
 
 </body>
