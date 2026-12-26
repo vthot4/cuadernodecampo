@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Limonero (Citrus × limon) — Codex Naturae</title>
     <meta name="description" content="Limonero (Citrus × limon). En las ramas con flores, observa el contraste entre el exterior violáceo de los capullos y el interior blanco de los pétalos. En el fruto destaca la punta saliente.">
+    <script src="../js/cuaderno.js"></script>
+    <link rel="icon" href="../img/ramita.svg">
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body class="species">
@@ -23,6 +25,12 @@
     </header>
 
     <main>
+    <nav class="quick-nav" aria-label="Secciones de la ficha">
+        <a href="#guia">Guía de observación</a>
+        <a href="#notas">Notas de campo</a>
+        <a href="#referencias">Referencias</a>
+        <a href="../teoria/glosario.html">Glosario</a>
+    </nav>
     <!-- Foto principal + Taxonomía -->
     <div class="detail-main">
         <div class="detail-main__image">
@@ -65,6 +73,28 @@
         </div>
     </div>
 
+    <section class="detail-section guide" id="guia" data-months="4 5 6">
+        <h2 class="detail-section__title">Guía de observación</h2>
+        <div class="detail-grid">
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Identificación:</span>
+                <span>Mira a contraluz una hoja aún unida a la rama: se ven puntos translúcidos. El rabillo que la sostiene es estrecho, sin alas o con un reborde muy fino.</span>
+            </div>
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Especies similares:</span>
+                <span>En el naranjo amargo (<em>Citrus × aurantium</em>) ese rabillo suele tener dos alas anchas y el fruto es más redondo. Entre cítricos cultivados conviene comparar también flores y frutos.</span>
+            </div>
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Cuándo observarla:</span>
+                <span>De abril a junio, busca la floración principal en huertos resguardados del litoral cantábrico. En algunos cultivares coinciden flores y limones maduros.</span>
+            </div>
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Curiosidad:</span>
+                <span>Los puntos de la piel del limón son pequeñas bolsas de aceite aromático. La capa blanca y esponjosa que queda debajo se llama albedo.</span>
+            </div>
+        </div>
+    </section>
+
     <!-- Descripción Morfológica -->
     <section class="detail-section">
         <h2 class="detail-section__title">Cómo reconocerla</h2>
@@ -79,15 +109,15 @@
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Hojas:</span>
-                <span>Alternas, elípticas a ovado-oblongas, 6–11 cm; margen crenado; pecíolo brevemente alado; glándulas oleíferas translúcidas; verde intenso, coriáceas</span>
+                <span>Alternas y de tacto coriáceo, elípticas, de 6–11 cm, con el borde finamente dentado y el pecíolo sin alas o apenas alado.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Flores:</span>
-                <span>Pentámeras, 20–30 mm; pétalos blancos teñidos de púrpura exterior; intensamente fragantes; estambres 20–40 poliadelfos; floración remontante</span>
+                <span>Por lo general con cinco pétalos blancos, a menudo teñidos de púrpura por fuera. Los numerosos estambres se agrupan en haces.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Frutos:</span>
-                <span>Hesperidio ovoide, 7–12 cm; corteza amarilla con glándulas oleíferas; pulpa ácida (pH 2–3) en 8–10 gajos; semillas poliembriónicas</span>
+                <span>El limón es un hesperidio, una baya con corteza gruesa. La pulpa ácida se reparte en gajos; el número de semillas varía según la variedad.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Corteza:</span>
@@ -110,19 +140,19 @@
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Altitud:</span>
-                <span>0–600 m</span>
+                <span>En el norte prospera sobre todo a baja altitud, en lugares resguardados de las heladas.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Distribución:</span>
-                <span>Origen Assam/Myanmar; híbrido C. medica × C. aurantiifolia; cultivado globalmente</span>
+                <span>Híbrido cultivado del naranjo amargo (<em>Citrus × aurantium</em>) y el cidro (<em>Citrus medica</em>), extendido por regiones templadas cálidas y subtropicales.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Floración:</span>
-                <span>Remontante, pico primaveral</span>
+                <span>Principalmente en primavera. Puede florecer varias veces al año.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Fructificación:</span>
-                <span>6–9 meses tras antesis</span>
+                <span>El fruto tarda varios meses en madurar; el plazo depende de la temperatura y del cultivar.</span>
             </div>
         </div>
     </section>
@@ -133,19 +163,19 @@
         <div class="detail-grid">
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Usos tradicionales:</span>
-                <span>Fruto culinario universal (zumo, ralladura); limonada; repostería; conservante</span>
+                <span>El zumo y la ralladura del fruto se emplean en bebidas, salsas y repostería.</span>
             </div>
             <div class="detail-grid__row">
-                <span class="detail-grid__label">Uso medicinal:</span>
-                <span>Vitamina C (53 mg/100g); antiescorbútico histórico; aceite esencial (limoneno 60–70 %)</span>
+                <span class="detail-grid__label">Composición:</span>
+                <span>La pulpa aporta vitamina C y ácido cítrico. En la parte amarilla de la corteza hay aceites ricos en limoneno.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Comestibilidad:</span>
-                <span>Pulpa, zumo, corteza, hojas en infusión, flores comestibles</span>
+                <span>El uso culinario se refiere a frutos de procedencia alimentaria. La piel de limones ornamentales puede haber recibido tratamientos no aptos para el consumo.</span>
             </div>
             <div class="detail-grid__row">
-                <span class="detail-grid__label">Estado UICN:</span>
-                <span><span class="iucn-badge">NE — No evaluada</span></span>
+                <span class="detail-grid__label">Estado UICN (mundial):</span>
+                <span>No se indica una categoría de amenaza para este híbrido cultivado.</span>
             </div>
         </div>
     </section>
@@ -168,6 +198,13 @@
         </div>
     </section>
 
+    <section class="detail-section references" id="referencias">
+        <h2 class="detail-section__title">Referencias y consulta</h2>
+        <ul>
+            <li><a href="https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60454758-2">Plants of the World Online (Kew): <em>Citrus × limon</em></a></li>
+            <li><a href="https://www.nature.com/articles/nature25447">Wu y colaboradores (2018), <cite>Nature</cite>: origen y parentesco de los cítricos</a></li>
+        </ul>
+    </section>
     </main>
     <footer class="site-footer">
         <a href="../index.html#plantas">← Volver a Plantas</a>

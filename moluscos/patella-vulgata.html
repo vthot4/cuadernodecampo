@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Lapa común (Patella vulgata) — Codex Naturae</title>
     <meta name="description" content="Lapa común (Patella vulgata). La concha parece un pequeño cono con costillas que irradian desde la cima. Obsérvala de perfil, sin intentar despegarla de la roca.">
+    <script src="../js/cuaderno.js"></script>
+    <link rel="icon" href="../img/ramita.svg">
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body class="species">
@@ -23,6 +25,12 @@
     </header>
 
     <main>
+    <nav class="quick-nav" aria-label="Secciones de la ficha">
+        <a href="#guia">Guía de observación</a>
+        <a href="#notas">Notas de campo</a>
+        <a href="#referencias">Referencias</a>
+        <a href="../teoria/glosario.html">Glosario</a>
+    </nav>
     <!-- Foto principal + Taxonomía -->
     <div class="detail-main">
         <div class="detail-main__image">
@@ -65,33 +73,55 @@
         </div>
     </div>
 
+    <section class="detail-section guide" id="guia" data-months="1 2 3 4 5 6 7 8 9 10 11 12">
+        <h2 class="detail-section__title">Guía de observación</h2>
+        <div class="detail-grid">
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Identificación:</span>
+                <span>Mira el contorno desde arriba: suele ser ovalado, con la cima algo adelantada y sin orificio. El borde encaja en las irregularidades de la piedra. Las algas y los balanos pueden ocultar el relieve.</span>
+            </div>
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Especies similares:</span>
+                <span><em>Patella depressa</em> suele tener costillas más finas y un contorno algo pentagonal. Las formas se solapan: si el exterior no basta, anota <em>Patella</em> sp. sin levantarla.</span>
+            </div>
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Cuándo observarla:</span>
+                <span>De enero a diciembre, con bajamar y mar tranquilo. Mira desde roca firme las lapas que quedan al descubierto y mantén libre la salida antes de que suba la marea.</span>
+            </div>
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Curiosidad:</span>
+                <span>Muchas vuelven a la misma huella tras alimentarse. El ajuste entre la concha y ese punto de la roca ayuda a conservar agua durante la bajamar.</span>
+            </div>
+        </div>
+    </section>
+
     <!-- Descripción Morfológica -->
     <section class="detail-section">
         <h2 class="detail-section__title">Cómo reconocerla</h2>
         <div class="detail-grid">
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Concha:</span>
-                <span>Cónica, no espiralada; 3–7 cm diámetro; ápice subcentral; costillas radiales irregulares; borde festoneado; gris-verdosa con interior nacarado</span>
+                <span>Concha de una sola pieza, gris, parda o verdosa, con costillas de grosor irregular. En conchas vacías puede verse una zona blanquecina en el interior con una cicatriz muscular en forma de herradura.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Pie:</span>
-                <span>Muscular, ovalado, ocupa toda la apertura; adhesión por vacío y mucus; fuerza de adhesión >7 kg/cm²; locomoción por onda pedal</span>
+                <span>El pie muscular ocupa casi toda la abertura. Le permite avanzar y fijarse con fuerza al sustrato con ayuda del moco.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Rádula:</span>
-                <span>Docoglosa; dientes mineralizados con goethita (óxido de hierro); la estructura biológica más dura conocida (dureza >5 Mohs)</span>
+                <span>Cinta de dientes que raspa la película de algas de la roca. Sus dientes contienen fibras de goethita, un mineral rico en hierro, y destacan por su resistencia a la tracción.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Branquias:</span>
-                <span>Corona branquial paleal completa (ctenidio secundario); respiración también por manto vascularizado</span>
+                <span>Una corona de pliegues del manto rodea el pie. Estas branquias permiten el intercambio de gases con el agua.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Cicatriz de reposo:</span>
-                <span>Home scar: depresión exacta en la roca tallada por la concha; retorno al mismo punto tras cada excursión alimentaria</span>
+                <span>La superficie de la roca puede mostrar una depresión poco profunda con el contorno de la concha. Se distingue mejor cuando la lapa se ha desplazado por sí sola.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Tamaño:</span>
-                <span>Diámetro 3–7 cm; altura 1–3 cm; concha más alta en zonas expuestas al oleaje; peso 5–25 g</span>
+                <span>La concha puede alcanzar unos 6 cm de longitud. Su altura y perfil varían con las condiciones del lugar donde crece.</span>
             </div>
         </div>
     </section>
@@ -102,27 +132,27 @@
         <div class="detail-grid">
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Hábitat:</span>
-                <span>Intermareal rocoso (zona media-alta); superficies duras expuestas y semiexpuestas; dominante en costas atlánticas</span>
+                <span>Orillas rocosas del Atlántico, en superficies que quedan cubiertas y descubiertas con cada marea. Puede convivir con otras especies de lapa.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Alimentación:</span>
-                <span>Herbívora — raspa biofilm algal (diatomeas, algas coralinas juveniles, Ulva) con rádula; excursiones nocturnas radiales desde home scar</span>
+                <span>Raspa microalgas y pequeñas algas recién asentadas. Suele desplazarse cuando la roca está húmeda, tanto bajo el agua como fuera de ella.</span>
             </div>
             <div class="detail-grid__row">
-                <span class="detail-grid__label">Profundidad:</span>
-                <span>Zona intermareal alta a media (MHWS a MLWN); tolera emersión prolongada (>12 h)</span>
+                <span class="detail-grid__label">Nivel de marea:</span>
+                <span>Ocupa una franja amplia del intermareal. La altura a la que aparece depende de la humedad, el oleaje y la orientación de la roca.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Distribución:</span>
-                <span>Atlántico NE (Noruega ártica a Portugal); dominante en intermareal rocoso; sustituida por <em>P. depressa</em> hacia el sur</span>
+                <span>Atlántico nororiental, desde las costas del norte de Europa hasta la península ibérica, incluido el Cantábrico.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Reproducción:</span>
-                <span>Hermafrodita protándrica; macho primero (1–2 años), luego hembra; fecundación externa; larva trocófora planctónica</span>
+                <span>Muchos ejemplares maduran primero como machos y algunos pasan después a hembras. La fecundación es externa y las larvas forman parte del plancton antes de asentarse en la roca.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Fenología:</span>
-                <span>Desove otoño-invierno (octubre-enero); reclutamiento primavera; longevidad 10–20 años; actividad preferentemente nocturna/mareal</span>
+                <span>Visible en la roca todo el año. En buena parte de su área de distribución la reproducción se concentra en otoño e invierno, con variaciones locales.</span>
             </div>
         </div>
     </section>
@@ -133,19 +163,19 @@
         <div class="detail-grid">
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Importancia ecológica:</span>
-                <span>Especie estructural clave (keystone grazer); controla sucesión algal; su eliminación experimental causa proliferación de algas frondosas</span>
+                <span>Al pastar mantiene espacios de roca libres de algas grandes e influye en qué otras especies pueden asentarse en ellos.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Uso tradicional:</span>
-                <span>Marisqueo a pie tradicional en Cantabria; consumo como cebo de pesca y alimentación; presión extractiva histórica</span>
+                <span>Las lapas se han recogido como alimento y cebo. Para observarlas basta verlas sobre la roca; despegarlas puede dañar el pie e impedir que vuelvan a fijarse.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Importancia científica:</span>
-                <span>Material de rádula (goethita) estudiado para nanomateriales; modelo en estudios de homing behavior y ecología intermareal</span>
+                <span>Se estudian tanto los materiales que forman sus dientes como la capacidad de orientarse y regresar a una zona concreta de la roca.</span>
             </div>
             <div class="detail-grid__row">
-                <span class="detail-grid__label">Estado UICN:</span>
-                <span><span class="iucn-badge iucn-badge--lc">LC — Preocupación menor</span></span>
+                <span class="detail-grid__label">Conservación:</span>
+                <span>Al recoger sobre todo ejemplares grandes se puede retirar una proporción elevada de hembras. El tamaño de las lapas visibles no basta para valorar el estado de toda una población.</span>
             </div>
         </div>
     </section>
@@ -168,6 +198,15 @@
         </div>
     </section>
 
+    <section class="detail-section references" id="referencias">
+        <h2 class="detail-section__title">Referencias y consulta</h2>
+        <ul>
+            <li><a href="https://www.asturnatura.com/especie/patella-vulgata">Asturnatura: descripción y hábitat de la lapa común</a></li>
+            <li><a href="https://www.asturnatura.com/temarios/biologia/mariscos/gasteropodos-lapas">Asturnatura: guía comparativa de lapas del litoral</a></li>
+            <li><a href="https://royalsocietypublishing.org/doi/10.1098/rsif.2014.1326">Barber, Lu y Pugno (2015): resistencia a la tracción de los dientes de lapa</a></li>
+            <li>Consulta: <a href="https://www.gbif.org/species/search?q=Patella%20vulgata">buscar <em>Patella vulgata</em> en GBIF</a></li>
+        </ul>
+    </section>
     </main>
     <footer class="site-footer">
         <a href="../index.html#moluscos">← Volver a Moluscos</a>

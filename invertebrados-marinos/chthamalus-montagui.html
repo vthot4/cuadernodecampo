@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Cantamalus (Chthamalus montagui) — Codex Naturae</title>
     <meta name="description" content="Cantamalus (Chthamalus montagui). En la parte alta de la orilla, mira con lupa la abertura de las pequeñas placas calcáreas. En esta especie suele tener forma de cometa.">
+    <script src="../js/cuaderno.js"></script>
+    <link rel="icon" href="../img/ramita.svg">
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body class="species">
@@ -23,6 +25,12 @@
     </header>
 
     <main>
+    <nav class="quick-nav" aria-label="Secciones de la ficha">
+        <a href="#guia">Guía de observación</a>
+        <a href="#notas">Notas de campo</a>
+        <a href="#referencias">Referencias</a>
+        <a href="../teoria/glosario.html">Glosario</a>
+    </nav>
     <!-- Foto principal + Taxonomía -->
     <div class="detail-main">
         <div class="detail-main__image">
@@ -47,7 +55,7 @@
                 </div>
                 <div class="taxonomy-list__row">
                     <span class="taxonomy-list__label">Orden</span>
-                    <span class="taxonomy-list__value">Sessilia</span>
+                    <span class="taxonomy-list__value">Balanomorpha</span>
                 </div>
                 <div class="taxonomy-list__row">
                     <span class="taxonomy-list__label">Familia</span>
@@ -65,33 +73,55 @@
         </div>
     </div>
 
+    <section class="detail-section guide" id="guia" data-months="1 2 3 4 5 6 7 8 9 10 11 12">
+        <h2 class="detail-section__title">Guía de observación</h2>
+        <div class="detail-grid">
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Identificación:</span>
+                <span>Una foto de frente permite ampliar el opérculo, la tapa de cuatro piezas. En adultos poco erosionados, la junta transversal es curva y queda cerca de un extremo.</span>
+            </div>
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Especies similares:</span>
+                <span>En <em>Chthamalus stellatus</em> la abertura adulta suele ser ovalada, pero en los juveniles también parece una cometa. Compara varios adultos sin raspar la roca.</span>
+            </div>
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Cuándo observarla:</span>
+                <span>De enero a diciembre. En bajamar se distinguen bien las placas secas; en una poza tranquila puedes ver los apéndices que baten el agua.</span>
+            </div>
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Curiosidad:</span>
+                <span>Aunque el adulto vive fijo, la última fase larvaria explora la roca con sus antenas antes de elegir dónde adherirse.</span>
+            </div>
+        </div>
+    </section>
+
     <!-- Descripción Morfológica -->
     <section class="detail-section">
         <h2 class="detail-section__title">Cómo reconocerla</h2>
         <div class="detail-grid">
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Caparazón:</span>
-                <span>Cónico-deprimido; 6 placas parietales calcáreas fusionadas; diámetro basal 5–10 mm; opérculo con orificio estrellado (kite-shaped)</span>
+                <span>Seis placas calcáreas de tamaño parecido forman un cono bajo. En grupos muy densos los ejemplares pueden crecer en altura.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Opérculo:</span>
-                <span>Formado por tergo y escudo; apertura opercular con forma de cometa/estrella (diagnóstico vs <em>C. stellatus</em>: forma oval)</span>
+                <span>Dos escudos y dos tergos cierran la abertura. El desgaste de las placas puede ocultar la forma de la junta.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Cirros:</span>
-                <span>6 pares de cirros torácicos birramosos; extensibles para filtración; cubiertos de sedas; retráctiles en caparazón</span>
+                <span>Seis pares de apéndices torácicos con finas sedas. Los despliega en el agua y los recoge dentro del caparazón.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Coloración:</span>
-                <span>Placas gris-blanquecinas a parduscas; interior azulado; opérculo pardo; base calcárea cementada al sustrato</span>
+                <span>Las placas varían de gris blanquecino a pardo. La erosión y las algas cambian el aspecto de la superficie.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Base:</span>
-                <span>Membranosa (no calcárea) — diagnóstico vs <em>Semibalanus</em>; adhesión permanente mediante cemento proteico</span>
+                <span>Membranosa, no calcárea. El animal se fija de forma permanente al sustrato mediante un cemento natural.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Tamaño:</span>
-                <span>Diámetro 5–10 mm; altura 3–5 mm; menor que <em>Semibalanus balanoides</em> (que alcanza 15 mm)</span>
+                <span>La base suele medir unos pocos milímetros de diámetro, en ocasiones cerca de 1 cm.</span>
             </div>
         </div>
     </section>
@@ -102,27 +132,27 @@
         <div class="detail-grid">
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Hábitat:</span>
-                <span>Intermareal rocoso alto (supralitoral inferior); roca expuesta, grietas, superficies verticales; tolera emersión >18 h/día</span>
+                <span>Rocas de la franja intermareal, incluidas paredes verticales y grietas. Tolera pasar buena parte del día fuera del agua.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Alimentación:</span>
-                <span>Filtrador suspensívoro — extiende cirros torácicos durante inmersión mareal; captura fitoplancton, zooplancton, detritus (5–500 µm)</span>
+                <span>Los cirros recogen plancton y partículas orgánicas en suspensión cuando la marea cubre la roca.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Zonación:</span>
-                <span>Zona intermareal alta, por encima de <em>Semibalanus balanoides</em>; forma cinturón superior visible en roquedos atlánticos</span>
+                <span>Predomina en los niveles medio y alto del intermareal. Puede coincidir con otros balanos, sobre todo en las zonas de transición.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Distribución:</span>
-                <span>Atlántico NE (Escocia a Marruecos) y Mediterráneo occidental; abundante en todo el Cantábrico; límite norte en expansión</span>
+                <span>Atlántico nororiental, incluidas las costas del Cantábrico, y Mediterráneo.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Reproducción:</span>
-                <span>Hermafrodita simultánea; fecundación cruzada (pene extensible); incubación en cavidad del manto; larvas nauplius planctónicas (6 estadios) → cypris</span>
+                <span>Hermafrodita. Incuba los huevos y libera larvas nadadoras. Tras varias mudas, la larva cipris busca una superficie donde fijarse.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Fenología:</span>
-                <span>Liberación larval verano (junio-septiembre en Cantábrico); asentamiento otoñal; longevidad 3–5 años; indicador de calentamiento oceánico</span>
+                <span>Los adultos se ven todo el año. La liberación de larvas y la llegada de nuevos individuos a las rocas varían según la temperatura local.</span>
             </div>
         </div>
     </section>
@@ -133,15 +163,15 @@
         <div class="detail-grid">
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Importancia ecológica:</span>
-                <span>Especie formadora de hábitat; costras de balanos proporcionan microhábitat a ácaros, colémbolos y algas epilíticas</span>
+                <span>Los huecos entre los caparazones retienen humedad y ofrecen refugio a animales diminutos.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Bioindicador:</span>
-                <span>Desplazamiento latitudinal norte documentado como indicador de calentamiento oceánico; especie centinela del cambio climático</span>
+                <span>El seguimiento de los límites de distribución y de la abundancia relativa de varias especies ayuda a estudiar los efectos del calentamiento del mar.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Importancia científica:</span>
-                <span>Modelo clásico en ecología intermareal (zonación, competencia interespecífica con <em>Semibalanus</em>); estudios de Connell (1961)</span>
+                <span>La altura a la que vive permite estudiar cómo influyen el tiempo de emersión, las olas y la competencia por la roca.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Estado UICN:</span>
@@ -168,6 +198,14 @@
         </div>
     </section>
 
+    <section class="detail-section references" id="referencias">
+        <h2 class="detail-section__title">Referencias y consulta</h2>
+        <ul>
+            <li><a href="https://www.marinespecies.org/aphia.php?id=106230&amp;p=taxdetails">WoRMS: nombre aceptado y clasificación</a></li>
+            <li><a href="https://www.marlin.ac.uk/species/detail/1322">MarLIN: placas, opérculo y distribución en la orilla</a></li>
+            <li><a href="https://www.marlin.ac.uk/species/detail/1323">MarLIN: comparación con <em>Chthamalus stellatus</em></a></li>
+        </ul>
+    </section>
     </main>
     <footer class="site-footer">
         <a href="../index.html#invertebrados-marinos">← Volver a Invertebrados marinos</a>

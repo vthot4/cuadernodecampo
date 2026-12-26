@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Sepia (Sepia officinalis) — Codex Naturae</title>
     <meta name="description" content="Sepia (Sepia officinalis). Sigue la línea ondulante de la aleta que bordea el cuerpo. Si la ves de cerca, busca la pupila en forma de W: el color de la piel puede cambiar en segundos.">
+    <script src="../js/cuaderno.js"></script>
+    <link rel="icon" href="../img/ramita.svg">
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body class="species">
@@ -23,6 +25,12 @@
     </header>
 
     <main>
+    <nav class="quick-nav" aria-label="Secciones de la ficha">
+        <a href="#guia">Guía de observación</a>
+        <a href="#notas">Notas de campo</a>
+        <a href="#referencias">Referencias</a>
+        <a href="../teoria/glosario.html">Glosario</a>
+    </nav>
     <!-- Foto principal + Taxonomía -->
     <div class="detail-main">
         <div class="detail-main__image">
@@ -65,33 +73,57 @@
         </div>
     </div>
 
+    <p class="photo-credit">Fotografía: Diego Delso · CC BY-SA</p>
+
+    <section class="detail-section guide" id="guia" data-months="3 4 5 6 7 8">
+        <h2 class="detail-section__title">Guía de observación</h2>
+        <div class="detail-grid">
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Identificación:</span>
+                <span>Vista desde arriba, tiene un cuerpo ancho y ovalado. Las dos aletas laterales casi se tocan por detrás. Entre los ocho brazos cortos puede ocultar un par de tentáculos mucho más largos.</span>
+            </div>
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Especies similares:</span>
+                <span>En el choquito picudo, <em>Rhombosepion orbignyanum</em>, la punta del sepión sobresale entre las aletas por detrás. En la sepia común no suele asomar. El color no basta para distinguirlas.</span>
+            </div>
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Cuándo observarla:</span>
+                <span>De marzo a agosto, cuando muchas se acercan a la costa para reproducirse. Con el agua clara, mira sobre fondos de arena y junto a algas, sin perseguir a los animales ni tocar sus puestas.</span>
+            </div>
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Curiosidad:</span>
+                <span>Las «uvas de mar» son racimos de huevos. La hembra suele oscurecer con tinta la envoltura de cada huevo antes de fijarlo al soporte.</span>
+            </div>
+        </div>
+    </section>
+
     <!-- Descripción Morfológica -->
     <section class="detail-section">
         <h2 class="detail-section__title">Cómo reconocerla</h2>
         <div class="detail-grid">
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Cuerpo:</span>
-                <span>Manto ovalado-aplanado dorsoventralmente; longitud manto 15–40 cm (máximo 49 cm); aleta marginal ondulante continua</span>
+                <span>El manto es ancho y aplanado. A cada lado lo recorre una aleta estrecha. Para desplazarse con rapidez puede expulsar un chorro de agua por el sifón.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Brazos y tentáculos:</span>
-                <span>8 brazos cortos con 4 filas de ventosas; 2 tentáculos retráctiles con maza tentacular aplanada; pico córneo quitinoso</span>
+                <span>Los ocho brazos rodean la boca, provista de un pico duro. Los dos tentáculos de captura terminan en una zona ensanchada con ventosas y se retraen al atrapar una presa.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Concha interna:</span>
-                <span>Sepión (jibión): estructura calcárea porosa interna; función de flotabilidad regulable; 15–25 cm longitud</span>
+                <span>El sepión o jibión es una concha calcárea con numerosas cámaras que ayuda a regular la flotabilidad. Las piezas blancas que a veces aparecen en la playa pueden haber viajado con las corrientes.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Coloración:</span>
-                <span>Cromatóforos, iridóforos y leucóforos; cambio de color instantáneo; patrones de camuflaje, comunicación y cortejo</span>
+                <span>Los cromatóforos son pequeños sacos de pigmento cuyo tamaño visible cambia por acción muscular. Otras células reflejan la luz. Juntas permiten variar rápidamente el dibujo de la piel.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Ojos:</span>
-                <span>Grandes, en forma de W (pupila); visión polarizada; sin visión de color pero discriminan contraste y textura</span>
+                <span>Los ojos son grandes. La pupila adopta su característica forma de W con luz intensa y se abre al disminuir la luz. Distingue contrastes y puede percibir la polarización de la luz.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Tamaño:</span>
-                <span>Manto 15–40 cm; peso 1–4 kg (máximo 10 kg); ciclo vital 1–2 años (semelpara)</span>
+                <span>Los adultos grandes pueden superar los 40 cm de longitud de manto. Esta medida no incluye la cabeza, los brazos ni los tentáculos.</span>
             </div>
         </div>
     </section>
@@ -102,27 +134,27 @@
         <div class="detail-grid">
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Hábitat:</span>
-                <span>Fondos arenosos y mixtos; sublitoral (0–200 m); migración estacional costa-profundidad; enterramiento parcial en sedimento</span>
+                <span>Fondos de arena, fango o grava y zonas con algas. Puede cubrirse de sedimento y dejar solo los ojos al descubierto.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Alimentación:</span>
-                <span>Depredadora activa — crustáceos, peces, moluscos; tentáculos proyectados a velocidad (15 ms); caza visual con camuflaje previo</span>
+                <span>Caza principalmente crustáceos, peces y otros moluscos. Se aproxima a la presa con movimientos lentos antes de lanzar los tentáculos y sujetarla con los brazos.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Profundidad:</span>
-                <span>0–200 m (migración: costa en primavera-verano para reproducción; profundidad en invierno)</span>
+                <span>Desde aguas someras hasta unos 200 m. Muchas poblaciones se acercan a la orilla para reproducirse y se desplazan a aguas más profundas en la estación fría.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Distribución:</span>
-                <span>Atlántico oriental (Mar del Norte a Sudáfrica); Mediterráneo; abundante en Cantábrico y plataforma ibérica</span>
+                <span>Atlántico nororiental y oriental, desde el norte de Europa hasta las costas del noroeste de África. También vive en el Mediterráneo y en el Cantábrico.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Reproducción:</span>
-                <span>Semelpara; cortejo complejo con displays cromáticos; puesta en racimos negros ("uvas de mar") sobre sustratos duros; muerte post-reproductiva</span>
+                <span>En el cortejo cambian los dibujos de la piel. La hembra fija los huevos a algas u otros soportes sumergidos. Al eclosionar, las crías ya parecen pequeñas sepias.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Fenología:</span>
-                <span>Migración costera primavera (marzo-mayo); desove mayo-julio; eclosión tras 40–60 días; ciclo vital 1–2 años</span>
+                <span>La puesta costera suele intensificarse en primavera y verano. El tiempo de desarrollo de los huevos depende de la temperatura del agua. El ciclo vital suele durar uno o dos años.</span>
             </div>
         </div>
     </section>
@@ -133,19 +165,19 @@
         <div class="detail-grid">
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Uso comercial:</span>
-                <span>Alto valor pesquero; artes: nasas, trasmallos, jibioneras (pesca recreativa); precio 8–20 €/kg; >30.000 t/año captura europea</span>
+                <span>Especie de interés pesquero en el Atlántico y el Mediterráneo. Se captura, entre otras artes, con nasas y redes de enmalle.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Gastronomía:</span>
-                <span>Muy apreciada; en su tinta, plancha, rellena; tinta utilizada como pigmento (sepia) y en gastronomía; sepión para aves como suplemento cálcico</span>
+                <span>Se consume a la plancha, rellena o en su tinta. La tinta también se ha utilizado como pigmento, de donde procede el nombre del color sepia.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Importancia científica:</span>
-                <span>Modelo en cognición animal, camuflaje, cromatóforos; capacidad de aprendizaje complejo demostrada experimentalmente</span>
+                <span>Su capacidad de adaptar el dibujo de la piel al fondo permite estudiar cómo los cefalópodos perciben los contornos y las texturas.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Estado UICN:</span>
-                <span><span class="iucn-badge iucn-badge--lc">LC — Preocupación menor</span></span>
+                <span><span class="iucn-badge iucn-badge--lc">LC — Preocupación menor</span> a escala mundial (2012). Esta categoría no describe la situación de cada pesquería local.</span>
             </div>
         </div>
     </section>
@@ -168,6 +200,16 @@
         </div>
     </section>
 
+    <section class="detail-section references" id="referencias">
+        <h2 class="detail-section__title">Referencias y consulta</h2>
+        <ul>
+            <li><a href="https://www.asturnatura.com/temarios/biologia/mariscos/moluscos-sepia">Asturnatura: anatomía y comparación con otras sepias</a></li>
+            <li><a href="https://www.fao.org/fishery/aqspecies/2711/en">FAO: ficha de la sepia común</a></li>
+            <li><a href="https://www.marinespecies.org/aphia.php?id=1667212&amp;p=taxdetails">WoRMS: nombre aceptado del choquito picudo</a></li>
+            <li><a href="https://www.iucnredlist.org/species/162664/939991/pdf">UICN: distribución y evaluación mundial (2012)</a></li>
+            <li>Consulta: <a href="https://www.gbif.org/species/search?q=Sepia%20officinalis">buscar <em>Sepia officinalis</em> en GBIF</a></li>
+        </ul>
+    </section>
     </main>
     <footer class="site-footer">
         <a href="../index.html#moluscos">← Volver a Moluscos</a>

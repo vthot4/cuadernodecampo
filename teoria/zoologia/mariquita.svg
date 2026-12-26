@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Mariquita de siete puntos, vista dorsal</title>
+  <desc id="descripcion">Delante del pronoto negro asoma la cabeza con sus antenas. Tres pares de patas salen por los lados del cuerpo. Cada élitro rojo tiene tres puntos negros; otro punto se reparte entre los dos élitros.</desc>
+  <defs>
+    <g id="apendices" fill="none" stroke="#172e30" stroke-linejoin="round" stroke-linecap="round">
+      <path d="M358 79L344 54 320 38" stroke-width="5"/>
+      <path d="M322 40L309 30" stroke-width="10"/>
+      <path d="M323 156L254 147 232 105M295 231L214 219 187 263M296 281L227 349 235 390" stroke-width="14"/>
+      <path d="M232 105L219 92 217 82M187 263L167 270 157 265M235 390L220 410 210 414" stroke-width="7"/>
+      <path d="M210 78L217 83 223 76M153 257L157 265 149 269M203 411L210 414 208 422" stroke-width="3"/>
+    </g>
+    <g id="spots" fill="#142529">
+      <circle cx="295" cy="233" r="24"/><circle cx="323" cy="311" r="31"/><ellipse cx="299" cy="389" rx="25" ry="22" transform="rotate(32 299 389)"/>
+    </g>
+  </defs>
+  <rect width="760" height="520" rx="18" fill="#faf6e9"/>
+  <use href="#apendices"/><use href="#apendices" transform="translate(760 0) scale(-1 1)"/>
+  <g stroke="#12262a" stroke-width="4" stroke-linejoin="round">
+    <path d="M332 115Q325 67 380 65Q435 67 428 115Z" fill="#293b40"/>
+    <ellipse cx="335" cy="95" rx="10" ry="16" fill="#13282c"/><ellipse cx="425" cy="95" rx="10" ry="16" fill="#13282c"/>
+    <path d="M277 182Q282 108 339 101Q380 108 421 101Q478 108 483 182Z" fill="#24343a"/>
+    <path d="M278 172Q380 153 482 172C562 231 563 385 464 448Q417 478 380 468Q343 478 296 448C197 385 198 231 278 172Z" fill="#dc4a32"/>
+  </g>
+  <path d="M276 178C220 257 231 377 303 428Q348 460 380 452Q412 460 457 428C529 377 540 257 484 178C564 260 548 391 461 446Q417 474 380 466Q343 474 299 446C212 391 196 260 276 178" fill="#ac3525"/>
+  <path d="M292 156Q305 116 341 108L339 133 317 132 312 153Z M468 156Q455 116 419 108L421 133 443 132 448 153Z M338 170L368 166 351 184Z M422 170L392 166 409 184Z" fill="#fff1cd"/>
+  <path d="M357 164L380 185 403 164Z" fill="#13282c"/>
+  <use href="#spots"/><use href="#spots" transform="translate(760 0) scale(-1 1)"/>
+  <ellipse cx="380" cy="203" rx="33" ry="27" fill="#142529"/>
+  <path d="M380 169V468" stroke="#12262a" stroke-width="5"/>
+  <path d="M381 173V464" stroke="#fff0c9" stroke-opacity=".62" stroke-width="1.7"/>
+  <g stroke="#173e3f" fill="none" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M168 43H263L313 34M556 58H501L412 83M533 126H480L435 139M111 344H167L228 351M570 273H479L450 260M548 473H493L380 410"/>
+  </g>
+  <g fill="#173e3f" stroke="#faf6e9" stroke-width="2.5">
+    <circle cx="313" cy="34" r="6"/><circle cx="412" cy="83" r="6"/><circle cx="435" cy="139" r="6"/>
+    <circle cx="228" cy="351" r="6"/><circle cx="450" cy="260" r="6"/><circle cx="380" cy="410" r="6"/>
+  </g>
+  <g font-family="sans-serif" font-size="25" font-weight="bold" fill="#173e3f">
+    <text x="38" y="51">Antena</text><text x="572" y="66">Cabeza</text><text x="550" y="134">Pronoto</text>
+    <text x="28" y="352">Pata</text><text x="586" y="281">Élitro</text><text x="562" y="466">Unión de<tspan x="562" dy="30">los élitros</tspan></text>
+  </g>
+</svg>

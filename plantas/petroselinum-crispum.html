@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Perejil (Petroselinum crispum) — Codex Naturae</title>
     <meta name="description" content="Perejil (Petroselinum crispum). Las hojas están divididas en segmentos dentados y las flores se agrupan en pequeñas sombrillas. Hay plantas tóxicas muy parecidas: no uses esta pista para decidir qué comer.">
+    <script src="../js/cuaderno.js"></script>
+    <link rel="icon" href="../img/ramita.svg">
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body class="species">
@@ -23,6 +25,12 @@
     </header>
 
     <main>
+    <nav class="quick-nav" aria-label="Secciones de la ficha">
+        <a href="#guia">Guía de observación</a>
+        <a href="#notas">Notas de campo</a>
+        <a href="#referencias">Referencias</a>
+        <a href="../teoria/glosario.html">Glosario</a>
+    </nav>
     <!-- Foto principal + Taxonomía -->
     <div class="detail-main">
         <div class="detail-main__image">
@@ -65,13 +73,35 @@
         </div>
     </div>
 
+    <section class="detail-section guide" id="guia" data-months="6 7 8 9">
+        <h2 class="detail-section__title">Guía de observación</h2>
+        <div class="detail-grid">
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Identificación:</span>
+                <span>En plantas cultivadas de segundo año, compara las hojas anchas de la base con las superiores, de segmentos estrechos. Cada radio de la umbela termina en otra sombrillita de flores verde amarillentas.</span>
+            </div>
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Especies similares:</span>
+                <span>El perejil de perro (<em>Aethusa cynapium</em>), tóxico, tiene flores blancas y suele mostrar tres pequeñas láminas estrechas colgando bajo cada sombrillita. Su ausencia no demuestra que una planta sea comestible.</span>
+            </div>
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Cuándo observarla:</span>
+                <span>De junio a agosto, busca las umbelas en flor. En agosto y septiembre se distinguen mejor las costillas de los frutos al madurar.</span>
+            </div>
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Curiosidad:</span>
+                <span>Lo que suele venderse como «semilla» es en realidad un fruto seco o una de sus dos mitades. Cada mitad encierra una sola semilla.</span>
+            </div>
+        </div>
+    </section>
+
     <!-- Descripción Morfológica -->
     <section class="detail-section">
         <h2 class="detail-section__title">Cómo reconocerla</h2>
         <div class="detail-grid">
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Hábito:</span>
-                <span>Hierba bienal (roseta basal el primer año, tallo florífero el segundo)</span>
+                <span>Hierba generalmente bienal: forma una roseta basal el primer año y suele emitir el tallo florífero el segundo.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Altura:</span>
@@ -79,7 +109,7 @@
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Hojas:</span>
-                <span>Bi-tripinnadas, segmentos cuneados de 1–3 cm; pecíolo largo acanalado; var. crispum hojas rizadas, var. neapolitanum hojas planas; verde brillante; olor característico (apiol, miristicina)</span>
+                <span>Las inferiores tienen pecíolo largo y acanalado y están divididas dos o tres veces. Hay cultivares de hoja plana y de hoja rizada.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Flores:</span>
@@ -87,11 +117,11 @@
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Frutos:</span>
-                <span>Diaquenio ovoide, 2,5–3 mm, comprimido lateralmente, con 5 costillas prominentes</span>
+                <span>Fruto seco y ovoide, de unos 3 mm. Al madurar se separa en dos mitades con cinco costillas cada una.</span>
             </div>
             <div class="detail-grid__row">
-                <span class="detail-grid__label">Corteza:</span>
-                <span>Tallo erecto, estriado, glabro; raíz axonomorfa blanco-amarillenta, carnosa en var. tuberosum</span>
+                <span class="detail-grid__label">Tallo y raíz:</span>
+                <span>Tallo erecto, estriado y sin pelos. La raíz principal es blanquecina y se engrosa en los cultivares de raíz.</span>
             </div>
         </div>
     </section>
@@ -102,19 +132,19 @@
         <div class="detail-grid">
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Hábitat:</span>
-                <span>Cultivado globalmente; naturalizado en muros húmedos y cunetas</span>
+                <span>Huertos, jardines y macetas. Puede escapar del cultivo y crecer al pie de muros o en cunetas.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Suelo:</span>
                 <span>Fértil, húmedo, bien drenado; pH 6,0–7,0; rico en materia orgánica</span>
             </div>
             <div class="detail-grid__row">
-                <span class="detail-grid__label">Altitud:</span>
-                <span>0–1.500 m s.n.m.</span>
+                <span class="detail-grid__label">Ciclo de cultivo:</span>
+                <span>La recolección de hojas suele preceder a la aparición del tallo floral, por lo que muchos ejemplares cultivados no llegan a florecer.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Distribución:</span>
-                <span>Origen Mediterráneo oriental (Cerdeña, Líbano, Turquía); cultivado en todos los continentes</span>
+                <span>Kew sitúa su área nativa en el noroeste de África y la península balcánica. Se cultiva en gran parte del mundo.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Floración:</span>
@@ -133,19 +163,19 @@
         <div class="detail-grid">
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Usos tradicionales:</span>
-                <span>Culinario universal — hojas, tallos y raíz como condimento; base de tabulé, salsa verde, chimichurri</span>
+                <span>Las hojas y los tallos del perejil cultivado se usan en platos como la salsa verde y el tabulé. Algunos cultivares se seleccionan por su raíz.</span>
             </div>
             <div class="detail-grid__row">
-                <span class="detail-grid__label">Uso medicinal:</span>
-                <span>Diurético, carminativo; rico en vitaminas C (133 mg/100g) y K, ácido fólico; apiol tóxico en dosis elevadas</span>
+                <span class="detail-grid__label">Confusiones peligrosas:</span>
+                <span>Varias apiáceas tóxicas tienen hojas parecidas, entre ellas la cicuta (<em>Conium maculatum</em>). El olor y una fotografía no permiten descartar el riesgo.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Comestibilidad:</span>
-                <span>Hojas y tallos comestibles crudos o cocinados; raíz comestible en var. tuberosum</span>
+                <span>Para uso culinario, solo perejil de procedencia alimentaria conocida. No pruebes plantas silvestres para identificarlas.</span>
             </div>
             <div class="detail-grid__row">
-                <span class="detail-grid__label">Estado UICN:</span>
-                <span><span class="iucn-badge">NE — No evaluada</span></span>
+                <span class="detail-grid__label">Estado UICN (mundial):</span>
+                <span>No se atribuye aquí una categoría mundial al perejil. La presencia en huertos no informa del estado de las poblaciones silvestres.</span>
             </div>
         </div>
     </section>
@@ -160,7 +190,7 @@
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Ubicación:</span>
-                <span>Jardín privado, Castro Urdiales, Cantabria (43.3833° N, 3.2167° W)</span>
+                <span>Castro Urdiales, Cantabria</span>
             </div>
         </div>
         <div class="field-notes__entry">
@@ -168,6 +198,14 @@
         </div>
     </section>
 
+    <section class="detail-section references" id="referencias">
+        <h2 class="detail-section__title">Referencias y consulta</h2>
+        <ul>
+            <li><a href="https://powo.science.kew.org/taxon/urn:lsid:ipni.org:names:60442790-2">Plants of the World Online (Kew): <em>Petroselinum crispum</em></a></li>
+            <li><a href="https://www.infoflora.ch/en/flora/petroselinum-crispum.html">Info Flora: descripción botánica del perejil</a></li>
+            <li><a href="https://bsbi.org/in-your-area/local-botany/co-fermanagh/fermanagh-species-accounts/aethusa-cynapium-l">Botanical Society of Britain and Ireland: comparación con <em>Aethusa cynapium</em></a></li>
+        </ul>
+    </section>
     </main>
     <footer class="site-footer">
         <a href="../index.html#plantas">← Volver a Plantas</a>

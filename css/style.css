@@ -1,35 +1,25 @@
 /* Codex Naturae · papel, tinta y bosque */
 :root {
     color-scheme: light dark;
-    --paper: #faf9f3;
-    --card: #fffef9;
-    --wash: #eff1e6;
-    --ink: #1c3c30;
-    --text: #36473e;
-    --muted: #59685d;
-    --rule: #dcdfd3;
-    --accent: #855621;
-    --gold: #b2894b;
+    --paper: light-dark(#faf9f3, #14211e);
+    --card: light-dark(#fffef9, #1d2e28);
+    --wash: light-dark(#eff1e6, #233832);
+    --ink: light-dark(#1c3c30, #f3f0da);
+    --text: light-dark(#36473e, #e0e5d9);
+    --muted: light-dark(#59685d, #b4c3b9);
+    --rule: light-dark(#dcdfd3, #3b5148);
+    --accent: light-dark(#855621, #edc181);
+    --gold: light-dark(#b2894b, #ddb16c);
     --radius: 12px;
     --serif: Georgia, 'Times New Roman', serif;
     --sans: 'Lato', 'Segoe UI', system-ui, sans-serif;
     --width: min(86%, 1176px);
     --gap: clamp(14px, 1.65vw, 26px);
 }
-@media (prefers-color-scheme: dark) {
-    :root {
-        --paper: #14211e;
-        --card: #1d2e28;
-        --wash: #233832;
-        --ink: #f3f0da;
-        --text: #e0e5d9;
-        --muted: #b4c3b9;
-        --rule: #3b5148;
-        --accent: #edc181;
-        --gold: #ddb16c;
-    }
-    .brand::before { filter: brightness(0) invert(.9); }
-}
+:root[data-theme="dark"] { color-scheme: dark; }
+:root[data-theme="light"] { color-scheme: light; }
+[hidden] { display: none !important; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
 * { box-sizing: border-box; margin: 0; }
 html { scroll-padding-top: 20px; }
 body {
@@ -71,15 +61,16 @@ h3 { font-size: 1.65rem; }
     align-items: center;
 }
 .masthead, .section-head { justify-content: space-between; gap: 12px; }
-.masthead { min-height: 80px; }
+.masthead { min-height: 80px; position: relative; }
 .brand { gap: 10px; font-size: 1.85rem; font-weight: 600; }
 .brand::before {
     content: '';
     width: 39px;
     height: 44px;
-    background: url(../img/ramita.svg) center / contain no-repeat;
+    background: var(--ink);
+    mask: url(../img/ramita.svg) center / contain no-repeat;
 }
-.masthead nav { gap: clamp(18px, 3vw, 48px); color: var(--ink); font-size: .99rem; font-weight: 600; }
+.masthead nav { margin-left: auto; gap: clamp(18px, 3vw, 48px); color: var(--ink); font-size: .99rem; font-weight: 600; }
 .masthead nav a { min-height: 44px; position: relative; }
 .masthead [aria-current]::after {
     content: '';
@@ -92,11 +83,12 @@ h3 { font-size: 1.65rem; }
 .journal-link { gap: 9px; }
 .journal-link::before { content: ''; height: 22px; border-left: 1px solid var(--rule); margin-right: 1.35vw; }
 .cover {
-    --sky: #f7f4e7;
-    background: var(--sky) url(../img/paisaje.webp) center / 100% 100% no-repeat;
+    --sky: light-dark(#f7f4e7, #182f29);
+    background: linear-gradient(90deg, light-dark(transparent, var(--sky)) 20%, light-dark(transparent, #182f29ee) 42%, light-dark(transparent, #17271f26) 68%),
+                var(--sky) url(../img/paisaje.webp) center / 100% 100% no-repeat;
     border-block: 1px solid var(--rule);
     padding-block: clamp(62px, 5.2vw, 92px);
-    color: #354d40;
+    color: var(--text);
 }
 .eyebrow {
     color: var(--accent);
@@ -105,33 +97,30 @@ h3 { font-size: 1.65rem; }
     letter-spacing: .16em;
     gap: 8px;
 }
-.cover .eyebrow { color: #895b25; }
+.cover .eyebrow { color: var(--accent); }
 .cover .eyebrow svg { width: 18px; height: 18px; }
 .cover h1 {
-    color: #183d2e;
+    color: var(--ink);
     font-size: clamp(3rem, 5.15vw, 5.25rem);
     letter-spacing: -.047em;
     margin-block: 16px 14px;
 }
 .intro { max-width: min(46%, 495px); font-size: clamp(1.08rem, 1.38vw, 1.3rem); line-height: 1.55; text-wrap: pretty; }
 .cover-actions { flex-wrap: wrap; margin-top: 30px; gap: 14px 26px; font-size: .96rem; font-weight: 600; }
-.cover-actions b { margin-inline: 5px; color: #916227; }
-.cover-actions span a:hover { color: #193e31; text-decoration: underline; }
-.button { background: #214e3b; color: white; border-radius: 8px; padding: 13px 22px; gap: 16px; }
-.button:hover { background: #143427; color: white; }
-.cover :focus-visible { outline-color: #835124; }
-@media (prefers-color-scheme: dark) {
-    .cover {
-        --sky: #182f29;
-        background-image: linear-gradient(90deg, var(--sky) 20%, #182f29ee 42%, #17271f26 68%), url(../img/paisaje.webp);
-        color: var(--text);
-    }
-    .cover h1, .cover-actions span a:hover { color: var(--ink); }
-    .cover .eyebrow, .cover-actions b { color: var(--accent); }
-    .button { background: #f0eaca; color: #173c2c; }
-    .button:hover { background: #fff; color: #173c2c; }
-    .cover :focus-visible { outline-color: var(--accent); }
-}
+.cover-actions b { margin-inline: 5px; color: var(--accent); }
+.cover-actions span a:hover { color: var(--ink); text-decoration: underline; }
+button, select, input { font: inherit; color: inherit; border: 1px solid var(--rule); border-radius: 8px; background: var(--card); padding: 9px 12px; }
+button, select, summary { cursor: pointer; }
+button:hover { border-color: var(--gold); }
+button:disabled { opacity: .6; cursor: default; }
+.button, button[aria-pressed="true"], .monthly .tag { background: light-dark(#214e3b, #f0eaca); color: light-dark(white, #173c2c); }
+.button { border: none; border-radius: 8px; padding: 13px 22px; gap: 16px; }
+.button:hover { background: light-dark(#143427, #fff); color: light-dark(white, #173c2c); }
+.theme { display: grid; place-items: center; position: relative; margin-left: 12px; width: 42px; height: 42px; border-radius: 50%; color: var(--ink); }
+.theme select { position: absolute; inset: 0; width: 100%; opacity: 0; }
+.theme:focus-within { outline: 3px solid var(--accent); }
+.theme:hover { background: var(--wash); }
+.breadcrumb .theme { margin-left: auto; }
 
 /* Selección de especies y hábitats */
 main > .wrap { padding-block: clamp(36px, 3.5vw, 56px); }
@@ -145,7 +134,7 @@ main > .wrap + .wrap { border-top: 1px solid var(--rule); }
     gap: var(--gap);
     margin-top: 24px;
 }
-.feature, .habitats-grid a, .gallery__item, .lesson {
+.feature, .habitats-grid a, .gallery__item, .library a {
     position: relative;
     overflow: hidden;
     background: var(--card);
@@ -153,7 +142,7 @@ main > .wrap + .wrap { border-top: 1px solid var(--rule); }
     border: 1px solid var(--rule);
 }
 .feature { padding-bottom: 17px; box-shadow: 0 3px 8px #2c382406; }
-.feature img, .gallery__item img { width: 100%; aspect-ratio: 1.52; }
+.feature img, .gallery__item img { width: 100%; height: auto; aspect-ratio: 1.52; }
 .tag {
     position: absolute;
     top: 13px;
@@ -170,7 +159,7 @@ main > .wrap + .wrap { border-top: 1px solid var(--rule); }
 .feature strong { margin: 17px 18px 4px; }
 .feature strong::after, .journal strong::after { content: '↗'; float: right; font: 1.15rem var(--sans); color: var(--muted); }
 .feature i { display: block; margin-inline: 18px; color: var(--muted); font: italic 1.04rem/1.4 var(--serif); }
-.feature:hover, .lesson:hover, .gallery__item:hover, .habitats-grid a:hover { border-color: var(--gold); box-shadow: 0 7px 16px #2b3c2412; }
+.feature:hover, .library a:hover, .gallery__item:hover, .habitats-grid a:hover { border-color: var(--gold); box-shadow: 0 7px 16px #2b3c2412; }
 .habitats-grid { grid-template-columns: repeat(5, 1fr); }
 .habitats-grid a { text-align: center; font: 1.35rem var(--serif); padding-bottom: 14px; }
 .habitats-grid img { width: 100%; aspect-ratio: 16 / 9; margin-bottom: 14px; }
@@ -201,11 +190,42 @@ main > .wrap + .wrap { border-top: 1px solid var(--rule); }
 .species-list__common { font-weight: 600; }
 .species-list__name { color: var(--muted); font: italic 1.025rem/1.45 var(--serif); }
 .species-list__family { margin-left: auto; color: var(--muted); font-size: .83rem; }
-.lesson { display: grid; grid-template-columns: 35% 1fr; margin-top: 24px; }
-.lesson img { width: 100%; height: 100%; max-height: 320px; }
-.lesson > div { align-self: center; padding: clamp(24px, 4vw, 54px); max-width: 66ch; }
-.lesson h3 { margin-block: 12px; font-size: 2rem; }
-.lesson .more { margin-top: 18px; }
+
+/* Biblioteca y diario */
+.library, .about, .atlas-grid { display: grid; gap: var(--gap); grid-template-columns: repeat(2, minmax(0, 1fr)); }
+.library { grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr)); margin-top: 24px; }
+.library a { padding: clamp(18px, 2vw, 32px); }
+.library h3 { margin: 14px 0 8px; }
+.library p, .hint, #estado-copia { color: var(--muted); font-size: .98rem; }
+.library a:hover h3 { color: var(--accent); }
+.about p, #guardar { margin-top: 16px; }
+.wrap p a, #salidas a { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; }
+.stats { display: grid; grid-template-columns: repeat(4, 1fr); margin: 24px 0; padding: 14px; border-block: 1px solid var(--rule); }
+.stats div { display: flex; flex-direction: column-reverse; text-align: center; }
+.stats dd { color: var(--ink); font: 2rem var(--serif); }
+.stats dt { color: var(--muted); font-size: .93rem; }
+.map { position: relative; aspect-ratio: 540 / 470; background: url(../img/peninsula.svg) center / cover; border-radius: var(--radius); margin-bottom: 12px; }
+.map button { position: absolute; transform: translate(-50%, -100%); font-size: .93rem; font-weight: 700; white-space: nowrap; border: 1px solid var(--ink); box-shadow: 0 3px 8px #18362420; }
+.map button::after { content: ''; position: absolute; bottom: -7px; left: calc(50% - 6px); background: #9c4823; border: 2px solid white; width: 10px; height: 10px; border-radius: 50%; }
+.map button[data-area="castro"] { left: 47%; top: 17.2%; }
+.map button[data-area="guadarrama"] { left: 41.7%; top: 44.7%; }
+.map button:disabled { opacity: .8; }
+.log-controls, .filters { display: grid; align-items: end; gap: 12px; grid-template-columns: 1fr auto; margin-block: 18px; }
+.log-controls label, .filters label { font-size: .9rem; font-weight: 700; min-width: 0; }
+.log-controls select, .filters :is(input, select) { display: block; width: 100%; font: 1rem var(--sans); min-height: 46px; }
+.filters { grid-template-columns: 1.4fr repeat(3, 1fr) auto; }
+.filters button, .log-controls button { min-height: 46px; font-size: .94rem; font-weight: 600; }
+.season, #salidas details { border-block: 1px solid var(--rule); }
+.season p { color: var(--muted); }
+.months { display: grid; gap: 7px; grid-template-columns: repeat(6, minmax(0, 1fr)); margin-block: 14px; }
+.months button { text-transform: capitalize; padding-inline: 2px; font-size: .96rem; }
+summary { color: var(--ink); padding-block: 14px; font-weight: 700; }
+#resultados, #zona-activa { color: var(--muted); font-size: .96rem; margin-block: 12px; }
+#salidas summary small { display: block; margin-left: 20px; color: var(--muted); font-weight: normal; }
+#salidas ul { padding: 0 0 14px 25px; columns: 2 170px; }
+#salidas li { break-inside: avoid; margin-bottom: 6px; }
+#salidas details + details { border-top: 0; }
+#diario > h3 { margin-top: 30px; }
 .journal a { border-top: 2px solid var(--gold); padding-block: 18px; }
 .journal strong { margin-bottom: 10px; }
 .journal a:hover strong, .feature:hover strong, .more:hover { color: var(--accent); }
@@ -280,6 +300,19 @@ main > .wrap + .wrap { border-top: 1px solid var(--rule); }
 .theory li + li { margin-top: .5em; }
 .theory .gallery__grid { margin-bottom: 24px; }
 .detail-section :is(p, li, dd, aside) a { color: var(--accent); text-decoration: underline; text-underline-offset: .2em; }
+.guide .detail-grid { background: var(--wash); padding: clamp(15px, 2.4vw, 30px); border-radius: var(--radius); }
+.references ul { padding-left: 1.3em; }
+.plate { margin: 24px auto; }
+.plate img { width: 100%; height: auto; border-radius: var(--radius); }
+.plate figcaption { margin-top: 8px; font-size: .95rem; color: var(--muted); }
+.viewer { background: var(--card); color: var(--ink); width: min(96vw, 1050px); max-height: 96dvh; border: 0; padding: 16px; border-radius: var(--radius); margin: auto; }
+.viewer::backdrop { background: #0c1511db; }
+body:has(.viewer[open]) { overflow: hidden; }
+.viewer img { width: 100%; height: min(65dvh, 75vw); object-fit: contain; }
+.viewer p { text-align: center; margin: 10px 0; }
+.viewer-actions { display: flex; align-items: center; justify-content: center; gap: 12px; flex-wrap: wrap; }
+.viewer-actions a { text-decoration: underline; }
+.viewer form { text-align: right; margin-bottom: 8px; }
 
 @media (prefers-reduced-motion: no-preference) {
     html { scroll-behavior: smooth; }
@@ -297,6 +330,10 @@ main > .wrap + .wrap { border-top: 1px solid var(--rule); }
     .species-list__family { display: none; }
 }
 @media (max-width: 920px) {
+    .filters { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    .filters button { grid-column: span 2; }
+    .log-controls { grid-template-columns: 1fr; }
+    .months { grid-template-columns: repeat(4, minmax(0, 1fr)); }
     .highlights-grid, .gallery__grid, .journal { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     .cover {
         background-position: 36% center;
@@ -311,6 +348,12 @@ main > .wrap + .wrap { border-top: 1px solid var(--rule); }
 @media (max-width: 740px) {
     :root { --width: 90%; }
     .masthead { flex-direction: column; padding-top: 12px; gap: 3px; }
+    .masthead .theme { position: absolute; right: 0; top: 9px; }
+    .breadcrumb { position: relative; padding-right: 44px; }
+    .breadcrumb .theme { position: absolute; right: 0; top: -5px; }
+    .stats { grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .months { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+    .map button { font-size: .83rem; }
     .masthead nav { width: 100%; justify-content: space-between; gap: 5px; font-size: .92rem; }
     .masthead [aria-current]::after { bottom: 0; }
     .journal-link::before { display: none; }
@@ -332,10 +375,9 @@ main > .wrap + .wrap { border-top: 1px solid var(--rule); }
     .habitats-grid a { grid-column: span 2; padding-bottom: 9px; }
     .habitats-grid a:nth-child(n+4) { grid-column: span 3; }
     .habitats-grid img { margin-bottom: 8px; }
-    .species-list, .detail-main, .detail-grid, .lesson { grid-template-columns: minmax(0, 1fr); }
+    .species-list, .detail-main, .detail-grid, .atlas-grid, .about { grid-template-columns: minmax(0, 1fr); }
     .detail-main__image { min-height: 0; aspect-ratio: 1.4; }
     .species-list__family { display: block; }
-    .lesson img { aspect-ratio: 2; }
     .breadcrumb { gap: 5px 9px; font-size: .87rem; }
     .habitat .detail-header { display: block; padding-bottom: 0; }
     .habitat .detail-header::after { display: block; height: 140px; margin-top: 18px; }
@@ -343,6 +385,10 @@ main > .wrap + .wrap { border-top: 1px solid var(--rule); }
     .gallery__caption { padding: 9px; }
 }
 @media (max-width: 540px) {
+    .filters { grid-template-columns: minmax(0, 1fr); gap: 8px; }
+    .filters button { grid-column: auto; }
+    .viewer-actions { font-size: .88rem; gap: 6px; }
+    .viewer-actions button { padding: 8px 6px; }
     .journal-link svg, .feature strong::after, .species-list__family { display: none; }
     .section-head h2 { font-size: clamp(1.3rem, 5.65vw, 1.75rem); }
     .more { font-size: .86rem; gap: 5px; }
@@ -366,7 +412,7 @@ main > .wrap + .wrap { border-top: 1px solid var(--rule); }
 @media print {
     :root { --paper: white; --ink: black; --card: white; --text: black; --muted: #333; --accent: #333; --width: 100%; }
     body { font-size: 11pt; }
-    .masthead nav, .cover-actions, .quick-nav, .site-footer, .skip, .more, .breadcrumb { display: none; }
+    .masthead nav, .cover-actions, .quick-nav, .site-footer, .skip, .more, .breadcrumb, .theme, #explorar, #sin-conexion, .log-controls { display: none; }
     .cover { background: none; padding: 0; }
     .cover h1, .cover .eyebrow, .intro, .iucn-badge { color: black; }
     .detail-main, .detail-grid__row, .species-list__item, .gallery__item, .feature { break-inside: avoid; }

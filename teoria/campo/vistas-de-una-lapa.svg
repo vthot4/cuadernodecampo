@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 450" width="760" height="450" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Una lapa en tres encuadres</title>
+  <desc id="descripcion">Primer encuadre: la lapa en una roca junto al agua. El segundo muestra el contorno oval y las costillas que irradian desde el ápice. El tercero muestra de perfil la altura de la concha adherida a la roca.</desc>
+  <defs>
+    <g id="concha" stroke-linejoin="round">
+      <path d="M-100 0L-94-22 -80-36 -60-51 -31-59 -1-61 30-58 58-48 83-30 98-9 96 11 87 31 64 48 34 58 3 60 -27 58 -55 51 -77 38 -95 20Z" fill="#e2be86" stroke="#573f30" stroke-width="4"/>
+      <path d="M-20 0L-94-22M-20 0L-80-36M-20 0L-60-51M-20 0L-31-59M-20 0L-1-61M-20 0L30-58M-20 0L58-48M-20 0L83-30M-20 0L98-9M-20 0L96 11M-20 0L87 31M-20 0L64 48M-20 0L34 58M-20 0L3 60M-20 0L-27 58M-20 0L-55 51M-20 0L-77 38M-20 0L-95 20M-20 0H-100" stroke="#895b37" stroke-width="3"/>
+      <g fill="none" stroke="#fff0c7" stroke-width="3">
+        <ellipse cx="-10" rx="68" ry="42"/><ellipse cx="-15" rx="43" ry="25"/>
+      </g>
+      <ellipse cx="-20" rx="14" ry="10" fill="#fff0c7" stroke="#593f2b" stroke-width="3"/>
+    </g>
+    <g id="marco" fill="none" stroke="#21423e" stroke-width="3">
+      <rect x="20" y="79" width="224" height="291" rx="12"/>
+    </g>
+    <g id="balano" stroke="#6e634b" stroke-width="2">
+      <path d="M-11-3L-4-10 6-9 12-1 6 9 -5 10 -12 4Z" fill="#f7edcb"/>
+      <path d="M-6 2L0-6 6 2 0 6Z" fill="#827254"/>
+    </g>
+  </defs>
+  <rect width="760" height="450" rx="18" fill="#faf6e9"/>
+  <g fill="#d1d1b9">
+    <rect x="20" y="79" width="224" height="291" rx="12"/>
+    <rect x="268" y="79" width="224" height="291" rx="12"/>
+    <rect x="516" y="79" width="224" height="291" rx="12" fill="#daeae2"/>
+  </g>
+  <path d="M20 91Q20 79 32 79H232Q244 79 244 91V210L213 167 190 139 141 161 104 132 62 146 20 123Z" fill="#609e9e"/>
+  <path d="M20 122L62 146 104 132 141 161 190 139 213 167 244 210M31 102L61 115 106 103 142 122 186 102 216 122" stroke="#f8fff0" stroke-width="5" fill="none"/>
+  <path d="M21 240L65 224 87 184 127 162M65 224L91 276 83 309 110 370M91 276L142 297 169 339 214 369M166 279L212 245 244 241" stroke="#777f6f" stroke-width="4" fill="none"/>
+  <use href="#balano" x="49" y="280"/><use href="#balano" x="69" y="293"/><use href="#balano" x="45" y="308"/>
+  <use href="#balano" x="192" y="302"/><use href="#balano" x="205" y="322"/><use href="#balano" x="218" y="298"/>
+  <use href="#concha" transform="translate(148 225) scale(.36)"/>
+  <rect x="98" y="185" width="100" height="80" fill="none" stroke="#173e3f" stroke-width="3.5" stroke-dasharray="10 6"/>
+  <path d="M268 179L295 161 314 111 359 79M492 297L448 318 431 370" stroke="#999e89" stroke-width="4" fill="none"/>
+  <use href="#concha" transform="translate(381 220)"/>
+  <path d="M360 216L360 135H394" fill="none" stroke="#173e3f" stroke-width="3"/>
+  <circle cx="361" cy="220" r="5" fill="#173e3f"/>
+  <path d="M516 266H740V358Q740 370 728 370H528Q516 370 516 358Z" fill="#b3b39c"/>
+  <path d="M516 266H740M543 313L578 287 629 292M621 369L637 327 691 316 706 279" stroke="#6b7566" stroke-width="4" fill="none"/>
+  <path d="M530 263Q565 226 590 188Q608 165 624 193Q646 220 729 262Q635 269 530 263Z" fill="#e2be86" stroke="#573f30" stroke-width="4"/>
+  <path d="M605 180L557 263M605 180L583 264M605 180L608 264M605 180L638 264M605 180Q621 214 666 264M605 180Q635 229 705 264" stroke="#895b37" stroke-width="3" fill="none"/>
+  <path d="M571 220Q607 225 652 221M550 246Q605 252 693 246" fill="none" stroke="#fff0c7" stroke-width="3"/>
+  <path d="M607 180H711M707 180V263M699 263H715" fill="none" stroke="#173e3f" stroke-width="3"/>
+  <circle cx="607" cy="180" r="5" fill="#173e3f"/>
+  <use href="#marco"/><use href="#marco" x="248"/><use href="#marco" x="496"/>
+  <g text-anchor="middle" font-family="sans-serif" font-size="26" font-weight="bold" fill="#173e3f">
+    <text x="132" y="51">1 · Entorno</text><text x="380" y="51">2 · Desde arriba</text><text x="628" y="51">3 · De perfil</text>
+    <g font-size="23">
+      <text x="421" y="124">Ápice</text><text x="666" y="157">Altura</text>
+      <text x="132" y="415">Sustrato</text><text x="380" y="415">Costillas</text><text x="628" y="415">Silueta</text>
+    </g>
+  </g>
+</svg>

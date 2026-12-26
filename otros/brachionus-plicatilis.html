@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Rotífero marino (Brachionus plicatilis) — Codex Naturae</title>
     <meta name="description" content="Rotífero marino (Brachionus plicatilis). Al microscopio, el movimiento de los cilios de la cabeza parece el giro de una rueda. La silueta por sí sola no distingue todas las especies de este grupo.">
+    <script src="../js/cuaderno.js"></script>
+    <link rel="icon" href="../img/ramita.svg">
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body class="species">
@@ -23,6 +25,12 @@
     </header>
 
     <main>
+    <nav class="quick-nav" aria-label="Secciones de la ficha">
+        <a href="#guia">Guía de observación</a>
+        <a href="#notas">Notas de campo</a>
+        <a href="#referencias">Referencias</a>
+        <a href="../teoria/glosario.html">Glosario</a>
+    </nav>
     <!-- Foto principal + Taxonomía -->
     <div class="detail-main">
         <div class="detail-main__image">
@@ -65,21 +73,43 @@
         </div>
     </div>
 
+    <section class="detail-section guide" id="guia" data-months="1 2 3 4 5 6 7 8 9 10 11 12">
+        <h2 class="detail-section__title">Guía de observación</h2>
+        <div class="detail-grid">
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Identificación:</span>
+                <span>En las hembras, fíjate en el borde dorsal de la cubierta del cuerpo, la lórica. Tiene seis puntas en la parte delantera y un contorno redondeado por detrás.</span>
+            </div>
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Especies similares:</span>
+                <span><em>Brachionus rotundiformis</em> suele ser más pequeño. Ni la talla ni las seis puntas bastan para separarlos: la observación es compatible con el complejo <em>B. plicatilis</em>, sin confirmar la especie.</span>
+            </div>
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Cuándo observarla:</span>
+                <span>De enero a diciembre puede haber hembras nadando en aguas salobres del litoral cantábrico. Su presencia varía de una poza a otra con la salinidad, la temperatura y el alimento disponible.</span>
+            </div>
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Curiosidad:</span>
+                <span>Las bolitas que a veces parecen seguir a una hembra son sus huevos. Los lleva sujetos al extremo posterior mientras nada.</span>
+            </div>
+        </div>
+    </section>
+
     <!-- Descripción Morfológica -->
     <section class="detail-section">
         <h2 class="detail-section__title">Cómo reconocerla</h2>
         <div class="detail-grid">
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Cuerpo:</span>
-                <span>Pseudocelomado, sacciforme, transparente; 130–340 µm longitud; simetría bilateral; cutícula (lórica) rígida con ornamentación</span>
+                <span>En las hembras, cuerpo translúcido y ovalado. La cabeza y el pie pueden retraerse dentro de la lórica.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Corona ciliar:</span>
-                <span>Aparato rotatorio anterior con dos anillos ciliados (trocos y cingulum); genera corrientes para alimentación y locomoción</span>
+                <span>Los cilios baten de forma coordinada, impulsan al animal y arrastran partículas hacia la boca. La corona no gira.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Lórica:</span>
-                <span>Caparazón cuticular con 6 espinas anteriores (2 mediales, 4 laterales); superficie con pliegues longitudinales (plicatilis)</span>
+                <span>Cubierta protectora del tronco. Las seis espinas del borde anterior dorsal se disponen en tres pares.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Pie:</span>
@@ -87,11 +117,11 @@
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Mástax:</span>
-                <span>Aparato masticador faríngeo con trophi maleorramados; trituración de microalgas y detritus</span>
+                <span>Faringe musculosa con pequeñas piezas duras a modo de mandíbulas que trituran el alimento.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Tamaño:</span>
-                <span>130–340 µm (complejo de especies crípticas: S, SM, L, SS); eutelia (~1000 células somáticas fijas)</span>
+                <span>Las hembras miden unas décimas de milímetro. Los machos son mucho menores.</span>
             </div>
         </div>
     </section>
@@ -102,27 +132,27 @@
         <div class="detail-grid">
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Hábitat:</span>
-                <span>Aguas salobres y marinas costeras (1–97‰ salinidad); lagunas litorales, estuarios, marismas, pozas supralitorales</span>
+                <span>Plancton de lagunas litorales, marismas y pozas costeras. También hay poblaciones en lagunas salinas del interior.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Alimentación:</span>
-                <span>Filtrador suspensívoro — microalgas (<em>Nannochloropsis</em>, <em>Isochrysis</em>), bacterias, detritus orgánico particulado (1–20 µm)</span>
+                <span>Filtra microalgas y otras partículas orgánicas suspendidas en el agua.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Tolerancia:</span>
-                <span>Eurihalino (1–97‰); euritérmico (5–40 °C); óptimo: 25 °C, 15–25‰ salinidad</span>
+                <span>Soporta cambios de salinidad, pero los límites de tolerancia varían entre las especies del complejo.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Distribución:</span>
-                <span>Cosmopolita en aguas salobres y costeras de todo el mundo; complejo de 15+ especies crípticas (sensu lato)</span>
+                <span>El complejo tiene una distribución muy amplia. Muchas citas antiguas agrupan bajo el mismo nombre especies difíciles de separar incluso al microscopio.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Reproducción:</span>
-                <span>Partenogénesis cíclica: amíctica (diploides, asexual) → míctica (haploides, producen machos y huevos de resistencia); duplicación poblacional en 1–2 días</span>
+                <span>Las hembras pueden producir hijas sin fecundación. En la fase sexual, de los huevos no fecundados nacen machos; los fecundados se convierten en huevos de resistencia.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Fenología:</span>
-                <span>Blooms poblacionales explosivos tras pulsos de nutrientes; huevos de resistencia viables >20 años en sedimento seco</span>
+                <span>Las poblaciones activas pueden desaparecer temporalmente del agua. En el sedimento quedan huevos de resistencia que pueden originar nuevas generaciones.</span>
             </div>
         </div>
     </section>
@@ -133,11 +163,11 @@
         <div class="detail-grid">
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Acuicultura:</span>
-                <span>Alimento vivo esencial para larvas de peces marinos; cultivo masivo industrial (>10⁹ individuos/día); enriquecimiento con HUFA</span>
+                <span>Por su pequeño tamaño y su movimiento, estos rotíferos sirven de alimento a larvas de peces marinos.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Importancia científica:</span>
-                <span>Modelo en ecotoxicología, bioensayos de calidad de agua, genética de poblaciones y especiación críptica</span>
+                <span>El grupo ayuda a estudiar cómo especies de aspecto casi idéntico pueden compartir una laguna y alcanzar su máxima abundancia en épocas distintas.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Papel ecológico:</span>
@@ -166,6 +196,16 @@
         <div class="field-notes__entry">
             Muestra de agua de poza supralitoral (salinidad estimada 35–40‰, T ~22 °C) examinada con microscopio de campo 40×. Identificados numerosos rotíferos brachionidos (~200 µm) con lórica plicada y 6 espinas anteriores características. Corona ciliar activa generando vórtice alimentario. Observada hembra amíctica con 2 huevos subitáneos adheridos externamente. Densidad estimada >500 ind/mL. Muestra acompañada de diatomeas pennadas y <em>Nannochloropsis</em>-like como recurso trófico.
         </div>
+    </section>
+
+    <section class="detail-section references" id="referencias">
+        <h2 class="detail-section__title">Referencias y consulta</h2>
+        <ul>
+            <li><a href="https://doi.org/10.1007/s10750-016-2725-7">Hydrobiologia: diversidad de especies en el complejo <em>Brachionus plicatilis</em></a>.</li>
+            <li><a href="https://www.nature.com/articles/s41598-022-10638-6">Scientific Reports: variación del tamaño entre especies y hábitats</a>.</li>
+            <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC3116854/">PLOS ONE: ciclo vital y poblaciones de <em>B. plicatilis</em> en la península ibérica</a>.</li>
+            <li>Consulta taxonómica: <a href="https://www.marinespecies.org/aphia.php?id=134982&amp;p=taxdetails"><em>Brachionus plicatilis</em> en WoRMS</a>.</li>
+        </ul>
     </section>
 
     </main>

@@ -13,7 +13,11 @@
     <meta property="og:url" content="https://vthot4.github.io/cuadernodecampo/">
     <meta property="og:image" content="https://vthot4.github.io/cuadernodecampo/img/paisaje.webp">
     <link rel="icon" href="img/ramita.svg">
+    <link rel="preload" as="image" href="img/paisaje.webp">
+    <script src="js/cuaderno.js"></script>
     <link rel="stylesheet" href="css/style.css">
+    <script defer src="js/catalogo.js"></script>
+    <script defer src="js/descarga.js"></script>
 </head>
 <body class="home" id="inicio">
     <a class="skip" href="#catalogo">Saltar al catálogo</a>
@@ -94,7 +98,10 @@
     </section>
 
     <section class="wrap" id="habitats">
-        <h2>Explora por hábitat</h2>
+        <div class="section-head">
+            <h2>Explora por hábitat</h2>
+            <a class="more" href="#diario" id="ver-mapa" hidden>Ver mapa <span aria-hidden="true">→</span></a>
+        </div>
         <div class="habitats-grid">
             <a href="habitats/bosque.html"><img loading="lazy" src="img/bosque.webp" alt="">Bosque</a>
             <a href="habitats/pradera.html"><img loading="lazy" src="img/pradera.webp" alt="">Pradera</a>
@@ -106,7 +113,24 @@
 
     <section class="wrap" id="catalogo">
         <h2>Catálogo de especies</h2>
-        <p>34 familias y 32 órdenes. Elige un grupo para comparar lo que has visto con las fotos y los rasgos de cada especie.</p>
+        <p>Busca por nombre común o científico. Los hábitats indican dónde puede vivir una especie, no necesariamente dónde la observé.</p>
+        <div id="explorar" hidden>
+            <form class="filters" role="search" aria-label="Buscar especies">
+                <label>Buscar especie
+                    <input type="search" name="texto" placeholder="Gorrión, Rosa canina…" autocomplete="off">
+                </label>
+                <label>Hábitat<select name="habitat"><option value="">Todos</option></select></label>
+                <label>Grupo<select name="grupo"><option value="">Todos</option></select></label>
+                <label>Familia<select name="familia"><option value="">Todas</option></select></label>
+                <button type="reset">Limpiar</button>
+            </form>
+            <details class="season">
+                <summary>Calendario de observación <span id="mes-activo"></span></summary>
+                <p>Elige un mes para ver qué buscar en el norte de España. Vuelve a pulsarlo para ver todo el año. Son épocas orientativas, no fechas de avistamiento.</p>
+                <div class="months" role="group" aria-label="Mes recomendado"></div>
+            </details>
+            <p id="resultados" role="status"></p>
+        </div>
         <nav class="quick-nav" aria-label="Grupos de especies">
             <a href="#plantas">Plantas</a>
             <a href="#aves">Aves</a>
@@ -124,7 +148,8 @@
                 <span class="type-section__count">6 especies</span>
             </div>
             <div class="species-list">
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-03-15" data-area="guadarrama" data-habitats="bosque pradera"
+                     data-months="5 6 7 9 10 11" data-aliases="Rosa silvestre Escaramujo Rosal perruno Dog rose">
                     <a href="plantas/rosa-canina.html">
                         <img class="species-list__thumb" loading="lazy" src="plantas/img/rosa-canina/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -134,7 +159,8 @@
                         <span class="species-list__family">Rosaceae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-01" data-area="castro" data-habitats="jardin costa"
+                     data-months="5 6" data-aliases="Manuka Mānuka Kahikātoa Árbol del té de Nueva Zelanda New Zealand tea tree">
                     <a href="plantas/leptospermum-scoparium.html">
                         <img class="species-list__thumb" loading="lazy" src="plantas/img/leptospermum-scoparium/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -144,7 +170,8 @@
                         <span class="species-list__family">Myrtaceae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-01" data-area="castro" data-habitats="jardin"
+                     data-months="1 2 3 4" data-aliases="Ciprés común Ciprés mediterráneo Italian cypress">
                     <a href="plantas/cupressus-sempervirens.html">
                         <img class="species-list__thumb" loading="lazy" src="plantas/img/cupressus-sempervirens/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -154,7 +181,8 @@
                         <span class="species-list__family">Cupressaceae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-01" data-area="castro" data-habitats="jardin costa"
+                     data-months="2 3 4 5" data-aliases="Romero Rosemary Rosmarinus officinalis">
                     <a href="plantas/salvia-rosmarinus.html">
                         <img class="species-list__thumb" loading="lazy" src="plantas/img/salvia-rosmarinus/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -164,7 +192,8 @@
                         <span class="species-list__family">Lamiaceae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-01" data-area="castro" data-habitats="jardin"
+                     data-months="6 7 8 9" data-aliases="Perejil Perejil común Parsley">
                     <a href="plantas/petroselinum-crispum.html">
                         <img class="species-list__thumb" loading="lazy" src="plantas/img/petroselinum-crispum/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -174,7 +203,8 @@
                         <span class="species-list__family">Apiaceae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-01" data-area="castro" data-habitats="jardin"
+                     data-months="4 5 6" data-aliases="Limonero Limón Lemon tree">
                     <a href="plantas/citrus-limon.html">
                         <img class="species-list__thumb" loading="lazy" src="plantas/img/citrus-limon/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -194,7 +224,8 @@
                 <span class="type-section__count">3 especies</span>
             </div>
             <div class="species-list">
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-31" data-area="castro" data-habitats="pradera costa"
+                     data-months="1 2 3 4 5 6 7 8 9 10 11 12" data-aliases="Buitre leonado Buitre común Griffon vulture Vautour fauve">
                     <a href="aves/gyps-fulvus.html">
                         <img class="species-list__thumb" loading="lazy" src="aves/img/gyps-fulvus/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -204,7 +235,8 @@
                         <span class="species-list__family">Accipitridae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-31" data-area="castro" data-habitats="costa humedal"
+                     data-months="1 2 3 4 5 6 7 8 9 10 11 12" data-aliases="Gaviota patiamarilla Yellow-legged gull Goéland leucophée">
                     <a href="aves/larus-michahellis.html">
                         <img class="species-list__thumb" loading="lazy" src="aves/img/larus-michahellis/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -214,7 +246,8 @@
                         <span class="species-list__family">Laridae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-01" data-area="castro" data-habitats="jardin"
+                     data-months="1 2 3 4 5 6 7 8 9 10 11 12" data-aliases="Gorrión común Gorrión doméstico Pardal House sparrow">
                     <a href="aves/passer-domesticus.html">
                         <img class="species-list__thumb" loading="lazy" src="aves/img/passer-domesticus/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -234,7 +267,8 @@
                 <span class="type-section__count">5 especies</span>
             </div>
             <div class="species-list">
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-02" data-area="castro" data-habitats="bosque pradera jardin"
+                     data-months="3 4 5 6 7 8 9 10" data-aliases="Abeja europea Abeja melífera Western honey bee Abeja común">
                     <a href="insectos/apis-mellifera.html">
                         <img class="species-list__thumb" loading="lazy" src="insectos/img/apis-mellifera/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -244,7 +278,8 @@
                         <span class="species-list__family">Apidae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-27" data-area="castro" data-habitats="jardin bosque"
+                     data-months="4 5 6 7 8 9" data-aliases="Insecto palo Fásmido galo French stick insect">
                     <a href="insectos/clonopsis-gallica.html">
                         <img class="species-list__thumb" loading="lazy" src="insectos/img/clonopsis-gallica/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -254,7 +289,8 @@
                         <span class="species-list__family">Bacillidae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-27" data-area="castro" data-habitats="pradera jardin bosque"
+                     data-months="3 4 5 6 7 8 9 10" data-aliases="Mariquita de siete puntos Vaquita de San Antonio Seven-spot ladybird">
                     <a href="insectos/coccinella-septempunctata.html">
                         <img class="species-list__thumb" loading="lazy" src="insectos/img/coccinella-septempunctata/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -264,7 +300,8 @@
                         <span class="species-list__family">Coccinellidae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-27" data-area="castro" data-habitats="pradera bosque jardin"
+                     data-months="4 5 6 7 8 9 10" data-aliases="Chinche rayada Chinche de las umbelíferas Italian striped bug">
                     <a href="insectos/graphosoma-italicum.html">
                         <img class="species-list__thumb" loading="lazy" src="insectos/img/graphosoma-italicum/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -274,7 +311,8 @@
                         <span class="species-list__family">Pentatomidae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-01" data-area="castro" data-habitats="jardin pradera"
+                     data-months="3 4 5 6 7 8 9 10" data-aliases="Hormiga negra de jardín Hormiga común Black garden ant">
                     <a href="insectos/lasius-niger.html">
                         <img class="species-list__thumb" loading="lazy" src="insectos/img/lasius-niger/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -294,7 +332,8 @@
                 <span class="type-section__count">3 especies</span>
             </div>
             <div class="species-list">
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-31" data-area="castro" data-habitats="costa humedal"
+                     data-months="4 5 6 7 8 9 10" data-aliases="Lubina Robalo European bass Bar commun">
                     <a href="peces/dicentrarchus-labrax.html">
                         <img class="species-list__thumb" loading="lazy" src="peces/img/dicentrarchus-labrax/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -304,7 +343,8 @@
                         <span class="species-list__family">Moronidae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-31" data-area="castro" data-habitats="costa"
+                     data-months="5 6 7 8 9 10" data-aliases="Mojarra Sargo mojarra Two-banded seabream Sar à tête noire">
                     <a href="peces/diplodus-vulgaris.html">
                         <img class="species-list__thumb" loading="lazy" src="peces/img/diplodus-vulgaris/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -314,7 +354,8 @@
                         <span class="species-list__family">Sparidae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-31" data-area="castro" data-habitats="costa"
+                     data-months="4 5 6 7 8 9 10" data-aliases="Durdo Maragota Pinto Ballan wrasse Vieille commune">
                     <a href="peces/labrus-bergylta.html">
                         <img class="species-list__thumb" loading="lazy" src="peces/img/labrus-bergylta/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -334,7 +375,8 @@
                 <span class="type-section__count">4 especies</span>
             </div>
             <div class="species-list">
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-01" data-area="castro" data-habitats="jardin"
+                     data-months="3 4 5 6 7 8 9 10 11" data-aliases="Caracol común Caracol de jardín Petit-gris Garden snail">
                     <a href="moluscos/cornu-aspersum.html">
                         <img class="species-list__thumb" loading="lazy" src="moluscos/img/cornu-aspersum/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -344,17 +386,19 @@
                         <span class="species-list__family">Helicidae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-02" data-area="castro" data-habitats="jardin bosque"
+                     data-months="3 4 5 6 7 8 9 10 11" data-aliases="Babosa española Spanish slug Babosa común">
                     <a href="moluscos/arion-vulgaris.html">
                         <img class="species-list__thumb" loading="lazy" src="moluscos/img/arion-vulgaris/miniatura.webp" alt="">
                         <span class="species-list__info">
                             <span class="species-list__name">Arion vulgaris</span>
-                            <span class="species-list__common">Babosa común</span>
+                            <span class="species-list__common">Babosa española</span>
                         </span>
                         <span class="species-list__family">Arionidae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-31" data-area="castro" data-habitats="costa"
+                     data-months="1 2 3 4 5 6 7 8 9 10 11 12" data-aliases="Lapa común Llámpara Common limpet Patelle commune">
                     <a href="moluscos/patella-vulgata.html">
                         <img class="species-list__thumb" loading="lazy" src="moluscos/img/patella-vulgata/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -364,7 +408,8 @@
                         <span class="species-list__family">Patellidae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-31" data-area="castro" data-habitats="costa"
+                     data-months="3 4 5 6 7 8" data-aliases="Sepia Jibia Choco Common cuttlefish Seiche commune">
                     <a href="moluscos/sepia-officinalis.html">
                         <img class="species-list__thumb" loading="lazy" src="moluscos/img/sepia-officinalis/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -384,7 +429,8 @@
                 <span class="type-section__count">8 especies</span>
             </div>
             <div class="species-list">
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-31" data-area="castro" data-habitats="costa"
+                     data-months="1 2 3 4 5 6 7 8 9 10 11 12" data-aliases="Anémona de mar Tomate de mar Beadlet anemone Actinie rouge">
                     <a href="invertebrados-marinos/actinia-equina.html">
                         <img class="species-list__thumb" loading="lazy" src="invertebrados-marinos/img/actinia-equina/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -394,7 +440,8 @@
                         <span class="species-list__family">Actiniidae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-01" data-area="castro" data-habitats="costa"
+                     data-months="4 5 6 7 8 9" data-aliases="Liebre de mar Liebre de mar mediterránea Sea hare">
                     <a href="invertebrados-marinos/aplysia-depilans.html">
                         <img class="species-list__thumb" loading="lazy" src="invertebrados-marinos/img/aplysia-depilans/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -404,7 +451,8 @@
                         <span class="species-list__family">Aplysiidae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-31" data-area="castro" data-habitats="costa"
+                     data-months="1 2 3 4 5 6 7 8 9 10 11 12" data-aliases="Cantamalus Balano de Montagu Montagu&#x27;s stellate barnacle">
                     <a href="invertebrados-marinos/chthamalus-montagui.html">
                         <img class="species-list__thumb" loading="lazy" src="invertebrados-marinos/img/chthamalus-montagui/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -414,7 +462,8 @@
                         <span class="species-list__family">Chthamalidae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-31" data-area="castro" data-habitats="costa"
+                     data-months="1 2 3 4 5 6 7 8 9 10 11 12" data-aliases="Estrella de mar común Common starfish Étoile de mer commune">
                     <a href="invertebrados-marinos/asterias-rubens.html">
                         <img class="species-list__thumb" loading="lazy" src="invertebrados-marinos/img/asterias-rubens/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -424,7 +473,8 @@
                         <span class="species-list__family">Asteriidae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-31" data-area="castro" data-habitats="costa"
+                     data-months="5 6 7 8 9" data-aliases="Pepino de mar Cohombro de mar Tubular sea cucumber Concombre de mer">
                     <a href="invertebrados-marinos/holothuria-tubulosa.html">
                         <img class="species-list__thumb" loading="lazy" src="invertebrados-marinos/img/holothuria-tubulosa/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -434,7 +484,8 @@
                         <span class="species-list__family">Holothuriidae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-31" data-area="castro" data-habitats="costa"
+                     data-months="4 5 6 7 8 9" data-aliases="Araña de mar Centollo Spider crab Araignée de mer">
                     <a href="invertebrados-marinos/maja-brachydactyla.html">
                         <img class="species-list__thumb" loading="lazy" src="invertebrados-marinos/img/maja-brachydactyla/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -444,17 +495,19 @@
                         <span class="species-list__family">Majidae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-31" data-area="castro" data-habitats="costa"
+                     data-months="5 6 7 8 9" data-aliases="Ofiura lisa Estrella serpiente Smooth brittle star Ophiure lisse Ophioderma longicauda">
                     <a href="invertebrados-marinos/ophioderma-longicauda.html">
                         <img class="species-list__thumb" loading="lazy" src="invertebrados-marinos/img/ophioderma-longicauda/miniatura.webp" alt="">
                         <span class="species-list__info">
-                            <span class="species-list__name">Ophioderma longicauda</span>
+                            <span class="species-list__name">Ophioderma longicaudum</span>
                             <span class="species-list__common">Ofiura lisa</span>
                         </span>
                         <span class="species-list__family">Ophiodermatidae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-31" data-area="castro" data-habitats="costa"
+                     data-months="1 2 3 4 5 6 7 8 9 10 11 12" data-aliases="Erizo de mar común Oriciu Purple sea urchin Oursin violet">
                     <a href="invertebrados-marinos/paracentrotus-lividus.html">
                         <img class="species-list__thumb" loading="lazy" src="invertebrados-marinos/img/paracentrotus-lividus/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -474,7 +527,8 @@
                 <span class="type-section__count">5 especies</span>
             </div>
             <div class="species-list">
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-31" data-area="castro" data-habitats="costa humedal"
+                     data-months="1 2 3 4 5 6 7 8 9 10 11 12" data-aliases="Rotífero marino Rotífero de agua salada Marine rotifer Rotifère marin">
                     <a href="otros/brachionus-plicatilis.html">
                         <img class="species-list__thumb" loading="lazy" src="otros/img/brachionus-plicatilis/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -484,7 +538,8 @@
                         <span class="species-list__family">Brachionidae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-31" data-area="castro" data-habitats="costa"
+                     data-months="1 2 3 4 5 6 7 8 9 10 11 12" data-aliases="Alga codium Velvet horn Codium tomenteux">
                     <a href="otros/codium-tomentosum.html">
                         <img class="species-list__thumb" loading="lazy" src="otros/img/codium-tomentosum/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -494,7 +549,8 @@
                         <span class="species-list__family">Codiaceae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-31" data-area="castro" data-habitats="bosque jardin"
+                     data-months="1 2 3 4 5 6 7 8 9 10 11 12" data-aliases="Oso de agua Tardígrado Water bear Tardigrade">
                     <a href="otros/milnesium-tardigradum.html">
                         <img class="species-list__thumb" loading="lazy" src="otros/img/milnesium-tardigradum/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -504,7 +560,8 @@
                         <span class="species-list__family">Milnesiidae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-31" data-area="castro" data-habitats="bosque"
+                     data-months="1 2 3 4 5 6 7 8 9 10 11 12" data-aliases="Cola de pavo Yesquero multicolor Turkey tail Tramète versicolore">
                     <a href="otros/trametes-versicolor.html">
                         <img class="species-list__thumb" loading="lazy" src="otros/img/trametes-versicolor/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -514,7 +571,8 @@
                         <span class="species-list__family">Polyporaceae</span>
                     </a>
                 </div>
-                <div class="species-list__item">
+                <div class="species-list__item" data-date="2026-05-31" data-area="castro" data-habitats="costa humedal"
+                     data-months="3 4 5 6 7 8 9 10" data-aliases="Lechuga de mar Sea lettuce Laitue de mer Alface-do-mar">
                     <a href="otros/ulva-lactuca.html">
                         <img class="species-list__thumb" loading="lazy" src="otros/img/ulva-lactuca/miniatura.webp" alt="">
                         <span class="species-list__info">
@@ -529,20 +587,68 @@
     </section>
 
     <section class="wrap" id="teoria">
-        <h2>Teoría de campo</h2>
-        <a class="lesson" href="teoria/botanica/partes-de-una-planta.html">
-            <img loading="lazy" src="plantas/img/rosa-canina/fruto.jpg" alt="Escaramujos del rosal silvestre">
-            <div>
+        <div class="section-head">
+            <h2>Biblioteca de campo</h2>
+            <a class="more" href="teoria/glosario.html">Glosario <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="library">
+            <a href="teoria/botanica/partes-de-una-planta.html">
                 <span class="eyebrow">Botánica</span>
                 <h3>Partes de una planta</h3>
-                <p>¿Dónde termina una hoja y empieza la siguiente? Sigue las ramas de un rosal para distinguir tallos, hojas, flores y frutos.</p>
-                <span class="more">Leer la guía <span aria-hidden="true">→</span></span>
-            </div>
-        </a>
+                <p>Del brote al escaramujo: aprende a leer las ramas de un rosal.</p>
+            </a>
+            <a href="teoria/zoologia/animales.html">
+                <span class="eyebrow">Zoología</span>
+                <h3>La vida de los animales</h3>
+                <p>Observa cómo se desplazan, se alimentan y se reproducen.</p>
+            </a>
+            <a href="teoria/ecologia/relaciones.html">
+                <span class="eyebrow">Ecología</span>
+                <h3>Relaciones en un ecosistema</h3>
+                <p>¿Quién se beneficia cuando una abeja visita una flor?</p>
+            </a>
+            <a href="teoria/microscopia/observacion.html">
+                <span class="eyebrow">Microscopía</span>
+                <h3>Mirar a otra escala</h3>
+                <p>Compara formas y tamaños y aprende qué se puede deducir de una imagen.</p>
+            </a>
+            <a href="teoria/campo/fotografia.html">
+                <span class="eyebrow">Trabajo de campo</span>
+                <h3>Observar y fotografiar</h3>
+                <p>Documenta los rasgos que importan sin alterar el entorno.</p>
+            </a>
+            <a href="teoria/glosario.html">
+                <span class="eyebrow">Consulta</span>
+                <h3>Glosario científico</h3>
+                <p>De la anatomía a la taxonomía, con ejemplos del cuaderno.</p>
+            </a>
+        </div>
     </section>
     <section class="wrap" id="diario">
         <h2>Diario de campo</h2>
-        <p>Últimas incorporaciones · Castro Urdiales, <time datetime="2026-05-31">31 de mayo de 2026</time></p>
+        <p>El diario recoge las fechas anotadas en las fichas. Para planificar una salida, consulta el <a href="#catalogo">calendario del catálogo</a>.</p>
+        <div id="atlas" hidden>
+            <dl class="stats"></dl>
+            <div class="atlas-grid">
+                <div>
+                    <div class="map" role="group" aria-label="Mapa de observaciones por zona. Elige un marcador para filtrar.">
+                        <button data-area="castro" aria-pressed="false">Castro Urdiales</button>
+                        <button data-area="guadarrama" aria-pressed="false">Sierra de Guadarrama</button>
+                    </div>
+                    <p class="hint">Mapa esquemático. Las observaciones se agrupan por municipio o sierra para proteger ubicaciones privadas y sensibles.</p>
+                </div>
+                <div>
+                    <h3>Salidas y observaciones</h3>
+                    <div class="log-controls">
+                        <label>Grupo<select id="grupo-mapa"><option value="">Todos los grupos</option></select></label>
+                        <button type="button" id="todas-zonas">Todas las zonas</button>
+                    </div>
+                    <p id="zona-activa" role="status"></p>
+                    <div id="salidas"></div>
+                </div>
+            </div>
+        </div>
+        <h3>Apuntes del 31 de mayo de 2026</h3>
         <div class="journal">
             <a href="invertebrados-marinos/chthamalus-montagui.html#notas">
                 <strong>Balano de Montagu</strong>Una franja de pequeños crustáceos cubre la roca en la playa de Ostende.
@@ -558,9 +664,23 @@
             </a>
         </div>
     </section>
+    <section class="wrap about" id="autor">
+        <div>
+            <h2>Sobre el autor</h2>
+            <p>Soy <a href="https://github.com/vthot4">vthot4</a>. En este cuaderno reúno mis observaciones de Castro Urdiales y de otros lugares que recorro. En cada ficha separo los rasgos de la especie de lo que anoté el día de la salida.</p>
+            <p>Las fotos son de referencia y no siempre muestran el ejemplar observado. Los créditos disponibles figuran en las fichas. Una identificación de campo puede cambiar al aparecer nuevos datos.</p>
+        </div>
+        <div id="sin-conexion" hidden>
+            <h2>Sin conexión</h2>
+            <p>Guarda las fichas, las guías, el mapa y las fotos en este navegador para llevarlos al campo. Las fuentes externas necesitan internet.</p>
+            <button type="button" class="button" id="guardar">Guardar el cuaderno</button>
+            <p role="status" id="estado-copia"></p>
+        </div>
+    </section>
     </main>
     <footer class="site-footer">
         <a href="#inicio">Volver arriba ↑</a>
+        <a href="#autor">Autor y descarga</a>
         <a href="https://github.com/vthot4/cuadernodecampo">Código en GitHub</a>
     </footer>
 

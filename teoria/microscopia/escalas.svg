@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="480" viewBox="0 0 760 480" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Igual longitud en la imagen, diferente longitud real</title>
+  <desc id="descripcion">Una línea a cada extremo acota cada dibujo. El rotífero A ocupa tres barras de cien micrómetros y el tardígrado B ocupa tres barras de doscientos micrómetros. Son medidas de ejemplo.</desc>
+  <defs>
+    <g id="limites" fill="none" stroke="#516969" stroke-width="2.5">
+      <path d="M55 27V211M415 27V211" stroke-dasharray="6 6"/>
+      <path d="M55 210H415M55 201V219M175 201V219M295 201V219M415 201V219"/>
+    </g>
+    <g id="barra" stroke="#182f34" stroke-width="8">
+      <path d="M509 136H629"/>
+    </g>
+    <g id="pata" stroke="#315664" stroke-width="3" stroke-linejoin="round">
+      <path d="M-23-8Q-28 9-16 25L-18 37Q-8 43 7 39L20 13Q23 3 19-9" fill="#9ac8c7"/>
+      <path d="M-16 37Q-29 36-25 46M-9 40Q-20 45-14 50M0 39Q-8 45-2 50M6 38Q0 42 7 47" fill="none"/>
+    </g>
+  </defs>
+  <rect width="760" height="480" rx="18" fill="#faf6e9"/>
+  <path d="M25 240H735" stroke="#a1b3a5" stroke-width="2"/>
+  <use href="#limites"/><use href="#limites" y="240"/>
+  <g stroke="#295849" stroke-width="3" stroke-linejoin="round">
+    <path d="M281 93Q329 100 364 98L415 90 375 109 414 130 359 119Q309 130 282 126Z" fill="#c6d9a8"/>
+    <path d="M318 99L320 122M339 99L341 120M356 99L358 118M368 99L375 109 366 119" fill="none"/>
+    <path d="M161 72Q127 80 96 53Q74 55 74 87Q71 102 87 108Q66 122 78 151Q84 175 103 162Q132 133 161 148Z" fill="#b9d8bd"/>
+    <path d="M118 36L156 48Q270 12 307 83L311 97 297 109 312 123Q288 192 155 172L121 186 132 153 103 160 127 129 103 119 122 107 104 95 127 79 105 59 134 66Z" fill="#d5e6b9"/>
+    <g fill="none" stroke-linecap="round">
+      <path d="M94 55L89 36M83 58L72 39M78 64L62 50M74 75L56 65M74 85L55 82M76 96L56 101M81 114L57 111M76 124L55 128M75 135L56 141M78 146L60 155M83 156L68 170M92 164L84 180M101 163L99 182"/>
+      <path d="M154 59Q258 29 294 83M156 159Q254 179 289 140" stroke="#7fa775"/>
+    </g>
+    <path d="M132 108Q169 86 180 112Q193 141 219 113" fill="none" stroke-width="9" stroke="#96b69a"/>
+    <ellipse cx="230" cy="107" rx="41" ry="31" fill="#95b697" stroke="#507550"/>
+    <path d="M150 91L163 101 151 115M179 90L167 101 178 113" fill="none"/>
+  </g>
+  <g stroke="#315664" stroke-width="3.5" stroke-linejoin="round">
+    <path d="M55 341L63 327Q92 289 137 303Q169 278 213 294Q251 272 291 295Q343 283 370 320Q392 353 368 378Q354 392 304 379Q271 399 237 381Q189 398 160 378Q122 389 99 365Q70 364 55 352Z" fill="#bbdcd4"/>
+    <path d="M131 311Q149 327 138 354M211 302Q226 325 214 355M289 302Q301 320 295 361M350 322Q364 341 354 360" fill="none" stroke="#719fa2"/>
+    <path d="M64 340L129 332" stroke-width="6"/>
+    <ellipse cx="144" cy="333" rx="19" ry="16" fill="#83b7b6"/>
+    <path d="M172 330Q195 307 230 319Q278 307 321 338Q296 359 260 352Q222 365 172 345Z" fill="#8ebaa1" stroke="#497a76"/>
+    <circle cx="99" cy="321" r="5" fill="#153d44"/>
+  </g>
+  <use href="#pata" transform="translate(136 368) rotate(13)"/>
+  <use href="#pata" transform="translate(211 371) rotate(6)"/>
+  <use href="#pata" transform="translate(288 372) rotate(1)"/>
+  <use href="#pata" transform="translate(363 364) rotate(-69)"/>
+  <use href="#barra"/><use href="#barra" y="240"/>
+  <g fill="#173e3f" text-anchor="middle" font-family="sans-serif" font-size="28" font-weight="bold">
+    <text x="569" y="84">A · Rotífero</text><text x="569" y="179">100 µm</text>
+    <text x="569" y="324">B · Tardígrado</text><text x="569" y="419">200 µm</text>
+  </g>
+</svg>

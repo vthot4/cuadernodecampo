@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Insecto palo (Clonopsis gallica) — Codex Naturae</title>
     <meta name="description" content="Insecto palo (Clonopsis gallica). Entre las ramas del seto, sigue con la vista las ramitas más finas. Si una tiene seis patas largas y dos antenas cortas, puede ser un insecto palo.">
+    <script src="../js/cuaderno.js"></script>
+    <link rel="icon" href="../img/ramita.svg">
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body class="species">
@@ -23,6 +25,12 @@
     </header>
 
     <main>
+    <nav class="quick-nav" aria-label="Secciones de la ficha">
+        <a href="#guia">Guía de observación</a>
+        <a href="#notas">Notas de campo</a>
+        <a href="#referencias">Referencias</a>
+        <a href="../teoria/glosario.html">Glosario</a>
+    </nav>
     <!-- Foto principal + Taxonomía -->
     <div class="detail-main">
         <div class="detail-main__image">
@@ -47,7 +55,7 @@
                 </div>
                 <div class="taxonomy-list__row">
                     <span class="taxonomy-list__label">Orden</span>
-                    <span class="taxonomy-list__value">Phasmida</span>
+                    <span class="taxonomy-list__value">Phasmatodea</span>
                 </div>
                 <div class="taxonomy-list__row">
                     <span class="taxonomy-list__label">Familia</span>
@@ -67,33 +75,55 @@
 
     <p class="photo-credit">Hembra adulta en hábitat natural · Gllawm (CC BY-SA 4.0)</p>
 
+    <section class="detail-section guide" id="guia" data-months="4 5 6 7 8 9">
+        <h2 class="detail-section__title">Guía de observación</h2>
+        <div class="detail-grid">
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Identificación:</span>
+                <span>En las hembras adultas se aprecian pequeños gránulos en el dorso del tórax. En una foto de detalle, busca también dos diminutos dientes en los fémures del par medio de patas.</span>
+            </div>
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Especies similares:</span>
+                <span>Las hembras adultas de <em>Bacillus rossius</em> tienen antenas más largas, con 20 o más segmentos frente a unos 12 o 13 en <em>Clonopsis gallica</em>. Una foto lejana de una ninfa rara vez basta.</span>
+            </div>
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Cuándo observarla:</span>
+                <span>De abril a septiembre, al anochecer. Busca ninfas entre las hojas tiernas en primavera y ejemplares mayores en las zarzas y los rosales durante el verano.</span>
+            </div>
+            <div class="detail-grid__row">
+                <span class="detail-grid__label">Curiosidad:</span>
+                <span>Una ninfa que pierde una pata puede reconstruirla poco a poco en las mudas siguientes. Una vez adulta ya no muda.</span>
+            </div>
+        </div>
+    </section>
+
     <!-- Descripción Morfológica -->
     <section class="detail-section">
         <h2 class="detail-section__title">Cómo reconocerla</h2>
         <div class="detail-grid">
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Hábito:</span>
-                <span>Fásmido estrictamente nocturno con cripsis extrema (mimetismo con ramitas secas). Durante el día permanece completamente inmóvil con las patas anteriores extendidas hacia delante, simulando una brindilla. Reproducción exclusivamente por partenogénesis telítoca obligada — no se conocen machos en condiciones naturales. Reacción de tanatosis (catalepsia rígida con patas pegadas al cuerpo) cuando se siente amenazada; puede dejarse caer al suelo. Capacidad de autotomía de extremidades (regeneración parcial en estadios ninfales)</span>
+                <span>Suele alimentarse por la noche. De día puede permanecer inmóvil en una rama con las patas delanteras extendidas. Si se siente amenazada puede dejarse caer o perder una pata, por lo que conviene observarla sin tocarla.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Tamaño:</span>
-                <span>Hembras adultas 60–70 mm de longitud corporal. Machos desconocidos (especie partenogenética obligada). Ninfas neonatas ~10 mm</span>
+                <span>Las hembras adultas miden unos 60–70 mm desde la cabeza al extremo del abdomen, sin contar las patas ni las antenas.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Cuerpo:</span>
-                <span>Extremadamente alargado, cilíndrico, completamente áptero. Aspecto de ramita seca, con superficie granulada (microtubérculos irregulares en mesonoto y metanoto). Coloración adulta pardo-grisácea variable (marrón claro a oscuro según el sustrato); ninfas de color verde brillante en los primeros estadios. Antenas cortas (12–13 artejos, 3–4 mm), significativamente más cortas que el mesonoto — carácter diagnóstico frente a <em>Bacillus rossius</em></span>
+                <span>Cilíndrico y muy alargado, verde o pardo. La coloración puede variar incluso entre individuos de una misma edad. Las antenas son mucho más cortas que el tramo central del tórax.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Tórax:</span>
-                <span>Protórax corto. Mesotórax y metatórax muy alargados, constituyendo la mayor parte de la longitud corporal, con granulación superficial característica. Sin vestigio alguno de alas ni tegminas. Patas delgadas, homocromáticas con el cuerpo; fémures anteriores inermes (sin espinas ni coloración diferencial en la cara interna — diagnóstico frente a <em>B. rossius</em>); fémures medios con dos pequeños dientes subapicales</span>
+                <span>El primer segmento es corto y los otros dos muy largos. Las patas son delgadas; en las hembras, los fémures delanteros suelen carecer de espinas y de manchas rojizas en la cara interna.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Abdomen:</span>
-                <span>10 segmentos visibles, estrechos y alargados, continuación del aspecto cilíndrico del tórax. Placa subgenital de la hembra alargada, alcanzando el ápice del noveno terguito y cubriendo completamente las valvas genitales (carácter diagnóstico genérico). Cercos cortos, rectos. Opérculo genital liso</span>
+                <span>Estrecho y segmentado, rematado por dos pequeños apéndices, los cercos. En las hembras adultas una placa ventral alargada cubre las estructuras de puesta.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Alas:</span>
-                <span>Completamente áptera — sin alas funcionales ni rudimentarias en ningún estadio de desarrollo. Carácter compartido con toda la familia Bacillidae europea. La dispersión se realiza exclusivamente por locomoción terrestre y transporte pasivo de huevos</span>
+                <span>No tiene alas, tampoco de adulta. Se desplaza a pie entre las ramas.</span>
             </div>
         </div>
     </section>
@@ -104,27 +134,27 @@
         <div class="detail-grid">
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Hábitat:</span>
-                <span>Maquis mediterráneo, garriga, setos, bordes de caminos con vegetación arbustiva, huertos, jardines y zonas boscosas con sotobosque de rosáceas. Preferencia por hábitats termófilos con buena cobertura arbustiva; frecuente en zarzales (<em>Rubus</em>) y rosales silvestres</span>
+                <span>Setos, bordes de caminos, matorrales y jardines con arbustos entre los que esconderse.</span>
             </div>
             <div class="detail-grid__row">
-                <span class="detail-grid__label">Sustrato:</span>
-                <span>Fitófaga foliar estricta, con preferencia marcada por Rosaceae: <em>Rubus</em> spp. (zarza — planta nutricia principal), <em>Rosa</em> spp. (rosales silvestres), <em>Prunus spinosa</em> (endrino), <em>Fragaria</em> spp. También acepta <em>Dorycnium pentaphyllum</em> (Fabaceae), betuláceas, fagáceas y salicáceas. Evita hojas pubescentes. Se alimenta exclusivamente de noche, royendo el parénquima foliar desde el borde</span>
+                <span class="detail-grid__label">Plantas refugio:</span>
+                <span>Las zarzas (<em>Rubus</em>) y los rosales silvestres (<em>Rosa</em>) le proporcionan alimento y refugio. Es más fácil distinguir su silueta si se observa el borde del seto a contraluz.</span>
             </div>
             <div class="detail-grid__row">
-                <span class="detail-grid__label">Altitud:</span>
-                <span>0–800 m s.n.m.; en la cornisa cantábrica registrada entre 65 y 230 m en zonas litorales de Asturias</span>
+                <span class="detail-grid__label">Detección:</span>
+                <span>Su camuflaje hace que pase inadvertida incluso en un arbusto pequeño. Un recuento diurno puede subestimar el número de ejemplares presentes.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Distribución:</span>
-                <span>Circunmediterránea occidental. Sur de Europa: Portugal (incluidas Azores y Madeira), España (incluida Mallorca y Tenerife), Francia (incluida Córcega), Italia (incluidas Sicilia, Cerdeña), Croacia. Norte de África noroccidental. En la Península Ibérica: distribuida por toda la fachada atlántica y mediterránea. En la cornisa cantábrica: registros en Asturias (La Castañalona, Oviedo, Gijón); probable presencia en Cantabria por continuidad biogeográfica en zonas litorales termófilas</span>
+                <span>Se encuentra en el suroeste de Europa, incluida la península ibérica. En el norte peninsular hay registros en Asturias. Para precisar su distribución conviene contar con imágenes que muestren los rasgos diagnósticos.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Fenología:</span>
-                <span>Especie univoltina. Adultas presentes de mayo a septiembre. Puesta de huevos en verano-otoño: la hembra deja caer las cápsulas al suelo desde la vegetación (sin selección de sustrato). Diapausa invernal obligada del huevo. Eclosión de ninfas en marzo-abril del año siguiente. Desarrollo postembrionario: 4 estadios ninfales en 3–4 meses. Longevidad de la hembra adulta: 3–5 meses</span>
+                <span>Las ninfas suelen aparecer en primavera y alcanzan el tamaño adulto tras varias mudas. La puesta puede prolongarse del verano al otoño.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Alimentación:</span>
-                <span>Herbívora estricta, exclusivamente folívora. Se alimenta de noche royendo hojas desde el margen; durante el día permanece inmóvil sin alimentarse. Preferencia por hojas tiernas de rosáceas. En cautividad acepta hiedra (<em>Hedera helix</em>), ligustro (<em>Ligustrum</em>) y privet. Fecundidad: 80–100 huevos por hembra a lo largo de su vida adulta</span>
+                <span>Come hojas de distintas plantas, en particular de rosáceas. Suele mordisquear el margen de la hoja; el daño aislado no identifica al insecto.</span>
             </div>
         </div>
     </section>
@@ -135,15 +165,15 @@
         <div class="detail-grid">
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Modo reproductivo:</span>
-                <span>Partenogénesis telítoca obligada — toda la descendencia es femenina sin intervención de machos. No se han observado machos en ninguna población natural a lo largo de toda su área de distribución. Poliploidía documentada (triploidía en algunas poblaciones). Estudios genéticos (Scali et al., 2010) evidencian distintos mecanismos de maduración ovocitaria según la región geográfica</span>
+                <span>Es habitual la partenogénesis: una hembra puede producir descendencia a partir de huevos no fecundados. En muchas poblaciones se observan casi exclusivamente hembras.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Huevos:</span>
-                <span>Cápsulas ovaladas de 2–2,5 mm de longitud, semejantes a semillas vegetales (mimetismo con excrementos de oruga o semillas). Color pardo oscuro, superficie granulosa con microtubérculos. Sin pedúnculo ni opérculo prominente (a diferencia de <em>B. rossius</em>). La hembra los deja caer al suelo sin enterrarlos ni seleccionar sustrato</span>
+                <span>Pardos y de superficie granulosa, recuerdan pequeñas semillas. La hembra los deja caer desde las ramas y quedan entre los restos vegetales del suelo.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Incubación:</span>
-                <span>4–6 meses en condiciones naturales (diapausa invernal obligada). En cautividad a 20–22 °C y 60–70% de humedad relativa: 3–5 meses. Eclosión sincrónica en primavera (marzo-abril)</span>
+                <span>Los huevos pueden pasar el invierno entre la hojarasca. Al salir, la ninfa ya se parece a un adulto diminuto: no pasa por una fase de pupa.</span>
             </div>
         </div>
     </section>
@@ -154,15 +184,15 @@
         <div class="detail-grid">
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Importancia ecológica:</span>
-                <span>Consumidor primario en cadenas tróficas de matorral y seto atlántico-mediterráneo. Presa de aves insectívoras nocturnas, reptiles (gecónidos), arañas y mantis. Indicadora de calidad de hábitat en matorral mediterráneo y setos con buena estructura arbustiva. Su presencia señala continuidad de cobertura vegetal sin tratamientos fitosanitarios agresivos</span>
+                <span>Al comer hojas forma parte de la cadena alimentaria del seto. Su parecido con las ramitas dificulta que lo detecten los depredadores que cazan con la vista.</span>
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Interacción humana:</span>
-                <span>Especie completamente inofensiva. Frecuentemente mantenida en cautividad como animal educativo (código de cultivo PSG 45). Alto valor divulgativo por su extraordinaria cripsis y su biología reproductiva (partenogénesis). Utilizada en talleres de educación ambiental para explicar conceptos de mimetismo, selección natural y reproducción asexual. Sin impacto agrícola significativo</span>
+                <span>Es un buen ejemplo de camuflaje en el que intervienen tanto la forma y el color del cuerpo como la postura que adopta el animal.</span>
             </div>
             <div class="detail-grid__row">
-                <span class="detail-grid__label">Estado UICN:</span>
-                <span><span class="iucn-badge">NE — No evaluada</span> (especie abundante en su rango; sin amenazas conocidas significativas; no incluida en listados de protección específicos en España)</span>
+                <span class="detail-grid__label">Conservación:</span>
+                <span>Los setos con arbustos de distintas edades y hojarasca al pie ofrecen refugio tanto a los insectos activos como a los huevos que caen al suelo.</span>
             </div>
         </div>
     </section>
@@ -177,7 +207,7 @@
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Ubicación:</span>
-                <span>Seto de zarzas en camino rural, Castro Urdiales, Cantabria (43.3833° N, 3.2167° W)</span>
+                <span>Seto de zarzas en camino rural, Castro Urdiales, Cantabria</span>
             </div>
         </div>
         <div class="field-notes__entry">
@@ -185,6 +215,14 @@
         </div>
     </section>
 
+    <section class="detail-section references" id="referencias">
+        <h2 class="detail-section__title">Referencias y consulta</h2>
+        <ul>
+            <li><a href="https://www.asturnatura.com/especie/clonopsis-gallica">Asturnatura: descripción, ciclo y especies similares</a></li>
+            <li><a href="https://www.lpo.fr/decouvrir-la-nature/fiches-especes/fiches-especes/invertebres/phasme">LPO: comparación ilustrada de insectos palo</a></li>
+            <li>Consulta: <a href="https://www.gbif.org/species/search?q=Clonopsis%20gallica">buscar <em>Clonopsis gallica</em> en GBIF</a></li>
+        </ul>
+    </section>
     </main>
     <footer class="site-footer">
         <a href="../index.html#insectos">← Volver a Insectos</a>

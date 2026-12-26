@@ -5,6 +5,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>[NOMBRE_COMUN] ([NOMBRE_CIENTIFICO]) — Codex Naturae</title>
     <meta name="description" content="[DESCRIPCION_BREVE]">
+    <script src="../js/cuaderno.js"></script>
+    <link rel="icon" href="../img/ramita.svg">
     <link rel="stylesheet" href="../css/style.css">
 </head>
 <body class="species">
@@ -24,6 +26,12 @@
     </header>
 
     <main>
+    <nav class="quick-nav" aria-label="Secciones de la ficha">
+        <a href="#guia">Guía de observación</a>
+        <a href="#notas">Notas de campo</a>
+        <a href="#referencias">Referencias</a>
+        <a href="../teoria/glosario.html">Glosario</a>
+    </nav>
     <!-- Foto principal + Taxonomía -->
     <div class="detail-main">
         <div class="detail-main__image">
@@ -66,6 +74,16 @@
         </div>
     </div>
     <p class="photo-credit">[AUTOR_FOTO] · [LICENCIA]</p>
+
+    <section class="detail-section guide" id="guia" data-months="[MESES_1_A_12_SEPARADOS_POR_ESPACIOS]">
+        <h2 class="detail-section__title">Guía de observación</h2>
+        <div class="detail-grid">
+            <div class="detail-grid__row"><span class="detail-grid__label">Identificación</span><span>[IDENTIFICACION]</span></div>
+            <div class="detail-grid__row"><span class="detail-grid__label">Especies similares</span><span>[DIFERENCIAS]</span></div>
+            <div class="detail-grid__row"><span class="detail-grid__label">Cuándo observarla</span><span>[TEMPORADA]</span></div>
+            <div class="detail-grid__row"><span class="detail-grid__label">Curiosidad</span><span>[CURIOSIDAD]</span></div>
+        </div>
+    </section>
 
     <!-- Descripción Morfológica -->
     <section class="detail-section">
@@ -162,7 +180,7 @@
             </div>
             <div class="detail-grid__row">
                 <span class="detail-grid__label">Ubicación:</span>
-                <span>[UBICACION]</span>
+                <span>[ZONA_APROXIMADA]</span>
             </div>
         </div>
         <div class="field-notes__entry">
@@ -181,6 +199,10 @@
                 <div class="gallery__caption">[PIE_DE_FOTO] · [AUTOR] ([LICENCIA])</div>
             </div>
         </div>
+    </section>
+    <section class="detail-section references" id="referencias">
+        <h2 class="detail-section__title">Referencias y consulta</h2>
+        <ul><li><a href="[URL_FUENTE]">[FUENTE]</a></li></ul>
     </section>
     </main>
 

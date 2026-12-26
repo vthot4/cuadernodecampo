@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 520" width="760" height="520" role="img" aria-labelledby="titulo descripcion">
+  <title id="titulo">Una hoja de rosal y sus cinco folíolos</title>
+  <desc id="descripcion">Cuatro folíolos laterales y uno terminal comparten un raquis. El tramo entre el primer par y el tallo es el pecíolo. La yema está en la axila de la hoja.</desc>
+  <defs>
+    <g id="foliolo" stroke="#215846" stroke-linejoin="round">
+      <path d="M0 0V-18" stroke-width="5"/>
+      <path fill="#86b86e" stroke-width="3" d="M0-15 Q-27-15-39-45 L-33-43 -47-66 -41-63 -48-86 -41-82 -42-105 -36-100 -30-124 -26-119 -17-139 -15-134 0-160 15-134 17-139 26-119 30-124 36-100 42-105 41-82 48-86 41-63 47-66 33-43 39-45 Q27-15 0-15Z"/>
+      <path fill="#548e58" stroke="none" d="M0-16V-157L14-131 17-136 26-116 29-120 36-97 40-101 39-79 45-82 39-60 44-63 30-40 36-42 Q24-16 0-16Z"/>
+      <path d="M0-15V-150 M-36-62Q-12-47 0-32Q12-47 36-62 M-39-85Q-11-67 0-51Q11-67 39-85 M-32-106Q-11-91 0-73Q11-91 32-106 M-23-122L0-95 23-122" fill="none" stroke-width="2.5"/>
+    </g>
+  </defs>
+  <rect width="760" height="520" rx="18" fill="#faf6e9"/>
+  <path d="M105 492Q370 478 657 451L655 435Q397 453 102 469Z" fill="#a17b51" stroke="#684527" stroke-width="3"/>
+  <path d="M122 476L306 467M463 459L571 450" stroke="#e9c28d" stroke-width="3"/>
+  <path d="M380 463V180" stroke="#215846" stroke-width="10"/>
+  <path d="M379 462V186" stroke="#88aa56" stroke-width="4"/>
+  <use href="#foliolo" transform="translate(380 194) scale(1.05)"/>
+  <use href="#foliolo" transform="translate(380 227) rotate(-54)"/>
+  <use href="#foliolo" transform="translate(380 227) rotate(54)"/>
+  <use href="#foliolo" transform="translate(380 339) rotate(-68) scale(.93)"/>
+  <use href="#foliolo" transform="translate(380 339) rotate(68) scale(.93)"/>
+  <path d="M380 462Q355 452 356 412L378 434 M380 462Q404 449 402 412L382 434" fill="#86b86e" stroke="#215846" stroke-width="3"/>
+  <path d="M396 458Q391 435 431 422Q425 458 396 458Z" fill="#bb5943" stroke="#6e392e" stroke-width="3"/>
+  <path d="M397 458L421 434" stroke="#f9d591" stroke-width="3"/>
+  <g stroke="#173e3f" fill="none" stroke-width="2.5">
+    <path d="M246 61H298L348 94M557 168H502L462 163M197 239H275L380 269M204 393H306L380 385M516 403H473L413 444M606 493H552L520 447"/>
+  </g>
+  <g fill="#173e3f" stroke="#faf6e9" stroke-width="2">
+    <circle cx="348" cy="94" r="6"/><circle cx="462" cy="163" r="6"/><circle cx="380" cy="269" r="6"/>
+    <circle cx="380" cy="385" r="6"/><circle cx="413" cy="444" r="6"/><circle cx="520" cy="447" r="6"/>
+  </g>
+  <g fill="#173e3f" font-family="sans-serif" font-size="25" font-weight="bold">
+    <text x="24" y="69">Folíolo terminal</text><text x="569" y="160">Folíolo<tspan x="569" dy="30">lateral</tspan></text>
+    <text x="88" y="247">Raquis</text><text x="86" y="401">Pecíolo</text><text x="528" y="411">Yema axilar</text><text x="617" y="501">Tallo</text>
+  </g>
+</svg>
